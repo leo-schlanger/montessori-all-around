@@ -15,6 +15,7 @@ export function Header() {
     { label: t("nav.educator"), href: "#educadora" },
     { label: t("nav.methodology"), href: "#metodologia" },
     { label: t("nav.services"), href: "#servicos" },
+    { label: t("nav.gallery"), href: "#galeria" },
     { label: t("nav.contact"), href: "#contacto" },
   ];
 

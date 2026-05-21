@@ -1,10 +1,11 @@
-import { Award, Globe, GraduationCap, Heart, Languages, Sparkles } from "lucide-react";
+import { Award, Globe, GraduationCap, Heart, Languages, PenLine, Sparkles } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 export function Educator() {
   const { t } = useTranslation();
   const header = useScrollReveal();
+  const welcome = useScrollReveal({ threshold: 0.1 });
   const photoSection = useScrollReveal({ threshold: 0.1 });
   const bioSection = useScrollReveal({ threshold: 0.1 });
   const banner = useScrollReveal();
@@ -53,6 +54,39 @@ export function Educator() {
           <p className="font-inter text-cinza-texto/80 leading-relaxed text-sm sm:text-base">
             {t("educator.title")}
           </p>
+        </div>
+
+        {/* Welcome Message */}
+        <div
+          ref={welcome.ref}
+          className={`max-w-4xl mx-auto mb-12 sm:mb-16 scroll-reveal ${welcome.isVisible ? "visible" : ""}`}
+        >
+          <div className="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 shadow-sm">
+            <div className="flex items-center gap-3 mb-6">
+              <PenLine className="w-5 h-5 text-coral" />
+              <h3 className="font-playfair text-xl text-cinza-texto font-medium">
+                {t("educator.welcome.title")}
+              </h3>
+            </div>
+            <div className="space-y-4 font-inter text-cinza-texto/80 text-sm sm:text-base leading-relaxed">
+              {(t("educator.welcome.content") as string).split("\n\n").map((paragraph, i) => (
+                <p
+                  key={i}
+                  className={i === 0 ? "text-base sm:text-lg text-cinza-texto font-medium" : ""}
+                >
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+            <blockquote className="mt-8 pl-4 border-l-2 border-coral/40">
+              <p className="font-playfair text-cinza-texto/70 text-sm sm:text-base italic leading-relaxed">
+                &ldquo;{t("educator.welcome.quote")}&rdquo;
+              </p>
+              <footer className="mt-2 font-inter text-cinza-texto/50 text-xs sm:text-sm">
+                — {t("educator.welcome.quoteAuthor")}
+              </footer>
+            </blockquote>
+          </div>
         </div>
 
         {/* Main Content */}

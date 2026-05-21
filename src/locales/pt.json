@@ -19,6 +19,7 @@
     "educator": "A Educadora",
     "methodology": "Metodologia",
     "services": "Serviços",
+    "gallery": "Galeria",
     "contact": "Contacto",
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu"
@@ -97,6 +98,12 @@
       "title": "Experiência Internacional",
       "countries": ["Portugal", "China", "Itália", "Estados Unidos"],
       "description": "Incluindo escolas de referência como Montessori School of Shanghai, The Little Oaks Montessori, Boundless Life e Nido Montessori Lisboa."
+    },
+    "welcome": {
+      "title": "Mensagem de Boas-Vindas",
+      "content": "Bem-vinda ao Montessori All Around. O meu nome é Roberta Carreira.\n\nOriginalmente do Brasil, mudei-me para Portugal aos nove anos e, ao longo da minha vida, tive a oportunidade de conhecer muitas culturas e formas de viver diferentes. Estas experiências ajudaram-me a desenvolver uma compreensão profunda das necessidades emocionais das crianças em tempos de mudança e da importância de criar ambientes onde se sintam seguras, respeitadas e livres para crescer.\n\nHá mais de 20 anos que trabalho como educadora Montessori qualificada, apoiando crianças e famílias através de uma educação significativa e centrada na criança. Sou apaixonada por ajudar os pais a trazer o Montessori para o dia-a-dia, incentivando a independência, a criatividade, a confiança e a aprendizagem com alegria em casa.\n\nA minha jornada Montessori começou enquanto vivia em Itália, onde estava a explorar a pintura e a arte quando conheci uma mentora maravilhosa que me apresentou o trabalho da Dra. Maria Montessori. A partir desse momento, soube que queria dedicar a minha vida ao trabalho com crianças através da filosofia Montessori.\n\nA par da educação, a arte e a criatividade sempre foram uma parte importante da minha vida. Adoro criar experiências de aprendizagem que alimentem a imaginação, o desenvolvimento emocional, a curiosidade e a autoexpressão. Enquanto educadora Montessori e mãe de dois filhos que frequentaram escolas Montessori, trago experiência profissional e compreensão pessoal para o meu trabalho com as famílias.\n\nQuando não estou a ensinar, gosto de yoga, pintura, fotografia, exposições de arte, viajar e passar tempo junto ao oceano com a minha família.\n\nEstou ansiosa por trabalhar com o seu filho e a sua família.",
+      "quote": "O maior sinal de sucesso para um professor é poder dizer: As crianças agora trabalham como se eu não existisse.",
+      "quoteAuthor": "Dra. Maria Montessori"
     }
   },
   "methodology": {
@@ -245,8 +252,39 @@
         "date": "Maio de 2026",
         "verified": true,
         "fullContent": "I am pleased to write this testimonial for Roberta, who has been an exceptional babysitter for our family.\n\nRoberta is kind, loving, creative, and incredibly warm in her approach. From the very beginning, she created a safe and nurturing environment where our daughters, Yasmine and Natalie, felt comfortable and cared for. Her natural ability to connect with children is evident in everything she does.\n\nYasmine often describes Roberta as kind, caring, warm, and thoughtful—qualities that truly define her character. What she appreciates most is how Roberta always brings games and books, making their time together engaging, fun, and enriching. She also has a calm and gentle presence that creates a strong sense of ease and trust.\n\nNatalie also adores Roberta and looks forward to the time they spend together. She often shares how much she enjoys Roberta's warmth and attention, and how happy she feels when they play and read together.\n\nRoberta consistently goes above and beyond, not only ensuring that our daughters are well looked after, but also that they are stimulated, happy, and emotionally supported. It is clear that she genuinely enjoys spending time with children and takes her role seriously.\n\nI wholeheartedly recommend Roberta to any family looking for a dependable, compassionate, and dedicated babysitter. She has been a wonderful presence in our lives."
+      },
+      {
+        "name": "Viktoriia Iakovlieva",
+        "role": "Mãe (Boundless Life)",
+        "quote": "A Roberta demonstrou consistentemente dedicação, profissionalismo e uma compreensão profunda da filosofia Montessori. É uma educadora compassiva, competente e comprometida.",
+        "date": "Abril de 2025",
+        "verified": true,
+        "fullContent": "I am writing to highly recommend Roberta Carreira as a Montessori teacher. My daughter was her student, during that period Roberta consistently demonstrated dedication, professionalism, and a deep understanding of the Montessori philosophy. Every day she showed care and created a warm and inspiring learning environment where every student felt safe, respected, and valued.\n\nShe supported each student's growth - academically, emotionally, and socially. Roberta is very attentive teacher; she gives warmth to each student.\n\nIn my opinion Roberta has genuine passion for education and she is very devoted to her job. All parents appreciated her and saw that each child was respected as individual.\n\nShe prepares all lessons and concerts carefully; she puts her soul into every lesson.\n\nIn summary, Roberta is a compassionate, knowledgeable, and committed educator. Any school would benefit greatly from presence on the team. I recommend Roberta Carreira without hesitation and with full confidence."
+      },
+      {
+        "name": "Marisella Cruz",
+        "role": "Mãe da Lilou",
+        "quote": "A Roberta e a Lilou desenvolveram um vínculo especial quase imediatamente. A Roberta é uma excelente professora Montessori e constrói uma ótima relação com os seus alunos.",
+        "date": "Abril de 2025",
+        "verified": true,
+        "fullContent": "Roberta Carreira taught our 4 year old daughter Lilou during our 3 month cohort with Boundless Life from September 2024-November 2024. It was Lilou's first experience with a more organized classroom environment and also her first time going to school in English.\n\nRoberta and Lilou developed a special bond almost immediately. Lilou often returned home from school speaking of Roberta. She loved to go to school each morning. Her English improved and I could tell her love of art was encouraged. She began to develop her reading and math skills and seemed to very much enjoy doing those activities.\n\nTheir end of cohort presentation impressed us with the new facts and songs she had learned and she said goodbye to Roberta with a full heart and a few tears. She still asks about her frequently.\n\nRoberta is an excellent Montessori teacher and builds a great bond with her students and we hope to see her again in the future!"
+      },
+      {
+        "name": "Nora Ball",
+        "role": "Mãe da Lara",
+        "quote": "A Robi é verdadeiramente uma das educadoras mais carinhosas, gentis, pacientes, calmas e dedicadas que já conhecemos. Mesmo um ano depois, a nossa filha ainda fala com carinho da Robi.",
+        "date": "Abril de 2025",
+        "verified": true,
+        "fullContent": "We had the pleasure of having Robi teach our daughter Lara. We are from Perth in Western Australia and Lara attended Boundless Life for 3 months from April to June 2024. Robi is truly one of the most caring, kind, patient, calm, and dedicated educators we have ever encountered. Even a year later, our daughter still speaks fondly of Robi and the profound impact she had on her learning journey.\n\nRobi created an environment where every child felt safe, valued, and genuinely cared for. It was clear that teaching was far more than just a job to her — she was deeply committed to nurturing each child's growth. She fostered a calm and supportive classroom atmosphere where our daughter truly thrived. Under Robi's guidance, Lara developed greater confidence, improved her emotional regulation, and strengthened her social skills.\n\nWe particularly appreciated Robi's incorporation of Montessori principles, encouraging independence and responsibility by involving the children in tasks such as tidying up the classroom. Robi was also incredibly approachable and supportive toward parents, always available for communication and collaboration.\n\nWe feel incredibly fortunate to have met Robi. We wholeheartedly recommend her as an educator — she is a remarkable teacher, an invaluable asset to any organization, and a truly exceptional human being."
       }
     ]
+  },
+  "gallery": {
+    "tag": "Galeria",
+    "title": "Momentos que Inspiram",
+    "description": "Um olhar sobre o nosso dia-a-dia: arte, natureza, descoberta e a alegria de aprender juntos.",
+    "quote": "As mãos são os instrumentos da inteligência do ser humano.",
+    "quoteAuthor": "Dra. Maria Montessori"
   },
   "contact": {
     "tag": "Contacto",
