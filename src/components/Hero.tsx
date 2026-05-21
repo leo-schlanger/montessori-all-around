@@ -118,10 +118,29 @@ export function Hero() {
             <span className="text-coral">{t("hero.titleHighlight")}</span>
           </h1>
 
-          {/* Subtitle - animated entrance */}
-          <p className="font-inter text-base sm:text-lg md:text-xl text-cinza-texto/80 mb-8 sm:mb-10 max-w-2xl leading-relaxed px-2 opacity-0 animate-fade-up hero-delay-3">
-            {t("hero.subtitle")}
-          </p>
+          {/* Introduction - animated entrance */}
+          <div className="font-inter text-cinza-texto/80 mb-8 sm:mb-10 max-w-3xl leading-relaxed px-2 opacity-0 animate-fade-up hero-delay-3 space-y-3 sm:space-y-4">
+            {(t("hero.subtitle") as string).split("\n\n").map((paragraph, i) => (
+              <p
+                key={i}
+                className={
+                  i === 0
+                    ? "text-base sm:text-lg md:text-xl text-cinza-texto/90 font-medium"
+                    : "text-sm sm:text-base"
+                }
+              >
+                {paragraph}
+              </p>
+            ))}
+            <blockquote className="pt-2 pl-4 border-l-2 border-coral/40">
+              <p className="font-playfair text-cinza-texto/60 text-sm sm:text-base italic">
+                &ldquo;{t("hero.quote")}&rdquo;
+              </p>
+              <footer className="mt-1 font-inter text-cinza-texto/40 text-xs sm:text-sm">
+                — {t("hero.quoteAuthor")}
+              </footer>
+            </blockquote>
+          </div>
 
           {/* Buttons - animated entrance */}
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto px-4 sm:px-0 opacity-0 animate-fade-up hero-delay-4">

@@ -27,9 +27,11 @@
   "hero": {
     "title": "Projeto educativo",
     "titleHighlight": "holístico",
-    "subtitle": "Apoiamos crianças, famílias, educadores e comunidades através de uma abordagem integrada que une pedagogia Montessori, arte, natureza e desenvolvimento humano.",
+    "subtitle": "Bem-vinda ao Montessori All Around. O meu nome é Roberta Carreira.\n\nOriginalmente do Brasil, mudei-me para Portugal aos nove anos e, ao longo da minha vida, tive a oportunidade de conhecer muitas culturas e formas de viver diferentes. Estas experiências ajudaram-me a desenvolver uma compreensão profunda das necessidades emocionais das crianças em tempos de mudança e da importância de criar ambientes onde se sintam seguras, respeitadas e livres para crescer.\n\nHá mais de 20 anos que trabalho como educadora Montessori qualificada, apoiando crianças e famílias através de uma educação significativa e centrada na criança. Sou apaixonada por ajudar os pais a trazer o Montessori para o dia-a-dia, incentivando a independência, a criatividade, a confiança e a aprendizagem com alegria em casa.\n\nA minha jornada Montessori começou enquanto vivia em Itália, onde estava a explorar a pintura e a arte quando conheci uma mentora maravilhosa que me apresentou o trabalho da Dra. Maria Montessori. A partir desse momento, soube que queria dedicar a minha vida ao trabalho com crianças através da filosofia Montessori.\n\nA par da educação, a arte e a criatividade sempre foram uma parte importante da minha vida. Adoro criar experiências de aprendizagem que alimentem a imaginação, o desenvolvimento emocional, a curiosidade e a autoexpressão. Enquanto educadora Montessori e mãe de dois filhos que frequentaram escolas Montessori, trago experiência profissional e compreensão pessoal para o meu trabalho com as famílias.\n\nQuando não estou a ensinar, gosto de yoga, pintura, fotografia, exposições de arte, viajar e passar tempo junto ao oceano com a minha família.\n\nEstou ansiosa por trabalhar com o seu filho e a sua família.",
     "discoverServices": "Descobrir serviços",
-    "getInTouch": "Entrar em contacto"
+    "getInTouch": "Entrar em contacto",
+    "quote": "O maior sinal de sucesso para um professor é poder dizer: As crianças agora trabalham como se eu não existisse.",
+    "quoteAuthor": "Dra. Maria Montessori"
   },
   "about": {
     "tag": "Sobre Nós",
@@ -96,14 +98,13 @@
     },
     "international": {
       "title": "Experiência Internacional",
-      "countries": ["Portugal", "China", "Itália", "Estados Unidos"],
+      "countries": [
+        "Portugal",
+        "China",
+        "Itália",
+        "Estados Unidos"
+      ],
       "description": "Incluindo escolas de referência como Montessori School of Shanghai, The Little Oaks Montessori, Boundless Life e Nido Montessori Lisboa."
-    },
-    "welcome": {
-      "title": "Mensagem de Boas-Vindas",
-      "content": "Bem-vinda ao Montessori All Around. O meu nome é Roberta Carreira.\n\nOriginalmente do Brasil, mudei-me para Portugal aos nove anos e, ao longo da minha vida, tive a oportunidade de conhecer muitas culturas e formas de viver diferentes. Estas experiências ajudaram-me a desenvolver uma compreensão profunda das necessidades emocionais das crianças em tempos de mudança e da importância de criar ambientes onde se sintam seguras, respeitadas e livres para crescer.\n\nHá mais de 20 anos que trabalho como educadora Montessori qualificada, apoiando crianças e famílias através de uma educação significativa e centrada na criança. Sou apaixonada por ajudar os pais a trazer o Montessori para o dia-a-dia, incentivando a independência, a criatividade, a confiança e a aprendizagem com alegria em casa.\n\nA minha jornada Montessori começou enquanto vivia em Itália, onde estava a explorar a pintura e a arte quando conheci uma mentora maravilhosa que me apresentou o trabalho da Dra. Maria Montessori. A partir desse momento, soube que queria dedicar a minha vida ao trabalho com crianças através da filosofia Montessori.\n\nA par da educação, a arte e a criatividade sempre foram uma parte importante da minha vida. Adoro criar experiências de aprendizagem que alimentem a imaginação, o desenvolvimento emocional, a curiosidade e a autoexpressão. Enquanto educadora Montessori e mãe de dois filhos que frequentaram escolas Montessori, trago experiência profissional e compreensão pessoal para o meu trabalho com as famílias.\n\nQuando não estou a ensinar, gosto de yoga, pintura, fotografia, exposições de arte, viajar e passar tempo junto ao oceano com a minha família.\n\nEstou ansiosa por trabalhar com o seu filho e a sua família.",
-      "quote": "O maior sinal de sucesso para um professor é poder dizer: As crianças agora trabalham como se eu não existisse.",
-      "quoteAuthor": "Dra. Maria Montessori"
     }
   },
   "methodology": {

@@ -27,9 +27,11 @@
   "hero": {
     "title": "Holistic educational",
     "titleHighlight": "project",
-    "subtitle": "We support children, families, educators and communities through an integrated approach that combines Montessori pedagogy, art, nature and human development.",
+    "subtitle": "Welcome to Montessori All Around. My name is Roberta Carreira.\n\nOriginally from Brazil, I moved to Portugal at the age of nine, and throughout my life I have had the opportunity to experience many different cultures and ways of living. These experiences helped me develop a deep understanding of children's emotional needs during times of change and the importance of creating environments where they feel safe, respected, and free to grow.\n\nFor over 20 years, I have worked as a qualified Montessori educator, supporting children and families through meaningful, child-centered education. I am passionate about helping parents bring Montessori into everyday life by encouraging independence, creativity, confidence, and joyful learning at home.\n\nMy Montessori journey began while living in Italy, where I was exploring painting and art when I met a wonderful mentor who introduced me to the work of Dr. Maria Montessori. From that moment on, I knew I wanted to dedicate my life to working with children through the Montessori philosophy.\n\nAlongside education, art and creativity have always been an important part of my life. I love creating learning experiences that nurture imagination, emotional development, curiosity, and self-expression. As both a Montessori teacher and a mother of two children who attended Montessori schools, I bring professional experience together with personal understanding into my work with families.\n\nWhen I'm not teaching, I enjoy yoga, painting, photography, art exhibitions, traveling, and spending time near the ocean with my family.\n\nI look forward to working with your child and your family.",
     "discoverServices": "Discover services",
-    "getInTouch": "Get in touch"
+    "getInTouch": "Get in touch",
+    "quote": "The greatest sign of success for a teacher is to be able to say: The children are now working as if I did not exist.",
+    "quoteAuthor": "Dr. Maria Montessori"
   },
   "about": {
     "tag": "About Us",
@@ -96,14 +98,13 @@
     },
     "international": {
       "title": "International Experience",
-      "countries": ["Portugal", "China", "Italy", "United States"],
+      "countries": [
+        "Portugal",
+        "China",
+        "Italy",
+        "United States"
+      ],
       "description": "Including leading schools such as Montessori School of Shanghai, The Little Oaks Montessori, Boundless Life and Nido Montessori Lisbon."
-    },
-    "welcome": {
-      "title": "Welcome Message",
-      "content": "Welcome to Montessori All Around. My name is Roberta Carreira.\n\nOriginally from Brazil, I moved to Portugal at the age of nine, and throughout my life I have had the opportunity to experience many different cultures and ways of living. These experiences helped me develop a deep understanding of children's emotional needs during times of change and the importance of creating environments where they feel safe, respected, and free to grow.\n\nFor over 20 years, I have worked as a qualified Montessori educator, supporting children and families through meaningful, child-centered education. I am passionate about helping parents bring Montessori into everyday life by encouraging independence, creativity, confidence, and joyful learning at home.\n\nMy Montessori journey began while living in Italy, where I was exploring painting and art when I met a wonderful mentor who introduced me to the work of Dr. Maria Montessori. From that moment on, I knew I wanted to dedicate my life to working with children through the Montessori philosophy.\n\nAlongside education, art and creativity have always been an important part of my life. I love creating learning experiences that nurture imagination, emotional development, curiosity, and self-expression. As both a Montessori teacher and a mother of two children who attended Montessori schools, I bring professional experience together with personal understanding into my work with families.\n\nWhen I'm not teaching, I enjoy yoga, painting, photography, art exhibitions, traveling, and spending time near the ocean with my family.\n\nI look forward to working with your child and your family.",
-      "quote": "The greatest sign of success for a teacher is to be able to say: The children are now working as if I did not exist.",
-      "quoteAuthor": "Dr. Maria Montessori"
     }
   },
   "methodology": {

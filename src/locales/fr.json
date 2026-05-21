@@ -27,9 +27,11 @@
   "hero": {
     "title": "Projet éducatif",
     "titleHighlight": "holistique",
-    "subtitle": "Nous accompagnons les enfants, les familles, les éducateurs et les communautés grâce à une approche intégrée qui unit pédagogie Montessori, art, nature et développement humain.",
+    "subtitle": "Bienvenue à Montessori All Around. Je m'appelle Roberta Carreira.\n\nOriginaire du Brésil, j'ai déménagé au Portugal à l'âge de neuf ans et, tout au long de ma vie, j'ai eu l'opportunité de découvrir de nombreuses cultures et façons de vivre différentes. Ces expériences m'ont aidée à développer une compréhension profonde des besoins émotionnels des enfants en période de changement et de l'importance de créer des environnements où ils se sentent en sécurité, respectés et libres de grandir.\n\nDepuis plus de 20 ans, je travaille en tant qu'éducatrice Montessori qualifiée, accompagnant les enfants et les familles à travers une éducation significative et centrée sur l'enfant. Je suis passionnée par l'idée d'aider les parents à intégrer Montessori dans la vie quotidienne, en encourageant l'indépendance, la créativité, la confiance et l'apprentissage joyeux à la maison.\n\nMon parcours Montessori a commencé lorsque je vivais en Italie, où j'explorais la peinture et l'art quand j'ai rencontré une merveilleuse mentore qui m'a fait découvrir l'œuvre du Dr Maria Montessori. À partir de ce moment, j'ai su que je voulais consacrer ma vie au travail avec les enfants à travers la philosophie Montessori.\n\nEn parallèle de l'éducation, l'art et la créativité ont toujours été une part importante de ma vie. J'aime créer des expériences d'apprentissage qui nourrissent l'imagination, le développement émotionnel, la curiosité et l'expression de soi. En tant qu'éducatrice Montessori et mère de deux enfants qui ont fréquenté des écoles Montessori, j'apporte expérience professionnelle et compréhension personnelle dans mon travail avec les familles.\n\nQuand je n'enseigne pas, j'apprécie le yoga, la peinture, la photographie, les expositions d'art, les voyages et les moments passés près de l'océan avec ma famille.\n\nJ'ai hâte de travailler avec votre enfant et votre famille.",
     "discoverServices": "Découvrir les services",
-    "getInTouch": "Nous contacter"
+    "getInTouch": "Nous contacter",
+    "quote": "Le plus grand signe de réussite pour un enseignant est de pouvoir dire : Les enfants travaillent maintenant comme si je n'existais pas.",
+    "quoteAuthor": "Dr Maria Montessori"
   },
   "about": {
     "tag": "À Propos de Nous",
@@ -96,14 +98,13 @@
     },
     "international": {
       "title": "Expérience Internationale",
-      "countries": ["Portugal", "Chine", "Italie", "États-Unis"],
+      "countries": [
+        "Portugal",
+        "Chine",
+        "Italie",
+        "États-Unis"
+      ],
       "description": "Y compris des écoles de référence comme Montessori School of Shanghai, The Little Oaks Montessori, Boundless Life et Nido Montessori Lisbonne."
-    },
-    "welcome": {
-      "title": "Message de Bienvenue",
-      "content": "Bienvenue à Montessori All Around. Je m'appelle Roberta Carreira.\n\nOriginaire du Brésil, j'ai déménagé au Portugal à l'âge de neuf ans et, tout au long de ma vie, j'ai eu l'opportunité de découvrir de nombreuses cultures et façons de vivre différentes. Ces expériences m'ont aidée à développer une compréhension profonde des besoins émotionnels des enfants en période de changement et de l'importance de créer des environnements où ils se sentent en sécurité, respectés et libres de grandir.\n\nDepuis plus de 20 ans, je travaille en tant qu'éducatrice Montessori qualifiée, accompagnant les enfants et les familles à travers une éducation significative et centrée sur l'enfant. Je suis passionnée par l'idée d'aider les parents à intégrer Montessori dans la vie quotidienne, en encourageant l'indépendance, la créativité, la confiance et l'apprentissage joyeux à la maison.\n\nMon parcours Montessori a commencé lorsque je vivais en Italie, où j'explorais la peinture et l'art quand j'ai rencontré une merveilleuse mentore qui m'a fait découvrir l'œuvre du Dr Maria Montessori. À partir de ce moment, j'ai su que je voulais consacrer ma vie au travail avec les enfants à travers la philosophie Montessori.\n\nEn parallèle de l'éducation, l'art et la créativité ont toujours été une part importante de ma vie. J'aime créer des expériences d'apprentissage qui nourrissent l'imagination, le développement émotionnel, la curiosité et l'expression de soi. En tant qu'éducatrice Montessori et mère de deux enfants qui ont fréquenté des écoles Montessori, j'apporte expérience professionnelle et compréhension personnelle dans mon travail avec les familles.\n\nQuand je n'enseigne pas, j'apprécie le yoga, la peinture, la photographie, les expositions d'art, les voyages et les moments passés près de l'océan avec ma famille.\n\nJ'ai hâte de travailler avec votre enfant et votre famille.",
-      "quote": "Le plus grand signe de réussite pour un enseignant est de pouvoir dire : Les enfants travaillent maintenant comme si je n'existais pas.",
-      "quoteAuthor": "Dr Maria Montessori"
     }
   },
   "methodology": {
