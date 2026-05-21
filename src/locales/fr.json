@@ -185,16 +185,6 @@
         "Expression artistique",
         "Sculpture et création"
       ]
-    },
-    "schoolConsulting": {
-      "title": "Conseil aux Écoles",
-      "description": "Accompagnement dans la création et le développement d'écoles Montessori, de la conception à la mise en œuvre.",
-      "features": [
-        "Ouverture d'écoles",
-        "Définition pédagogique",
-        "Formation des équipes",
-        "Suivi continu"
-      ]
     }
   },
   "testimonials": {
@@ -304,7 +294,6 @@
         "yoga": "Yoga pour Enfants",
         "nature": "Programmes Nature",
         "cultural": "Expériences Culturelles",
-        "schoolConsulting": "Conseil aux Écoles",
         "other": "Autre sujet"
       },
       "message": "Message",

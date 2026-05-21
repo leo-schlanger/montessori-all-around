@@ -4,7 +4,6 @@ import {
   Flower2,
   TreePine,
   Theater,
-  School,
   ArrowRight
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
@@ -62,15 +61,6 @@ export function Services() {
       bgGradient: "from-amarelo/20 to-amarelo/5",
       borderColor: "border-t-amarelo",
       iconBg: "bg-amarelo",
-    },
-    {
-      icon: School,
-      titleKey: "services.schoolConsulting.title",
-      descriptionKey: "services.schoolConsulting.description",
-      featuresKey: "services.schoolConsulting.features",
-      bgGradient: "from-azul-suave/20 to-azul-suave/5",
-      borderColor: "border-t-azul-suave",
-      iconBg: "bg-azul-suave",
     },
   ];
 

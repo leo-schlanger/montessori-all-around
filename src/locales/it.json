@@ -185,16 +185,6 @@
         "Espressione artistica",
         "Scultura e creazione"
       ]
-    },
-    "schoolConsulting": {
-      "title": "Consulenza per Scuole",
-      "description": "Supporto nella creazione e sviluppo di scuole Montessori, dalla concezione all'implementazione.",
-      "features": [
-        "Apertura di scuole",
-        "Definizione pedagogica",
-        "Formazione del team",
-        "Supporto continuo"
-      ]
     }
   },
   "testimonials": {
@@ -304,7 +294,6 @@
         "yoga": "Yoga per Bambini",
         "nature": "Programmi nella Natura",
         "cultural": "Esperienze Culturali",
-        "schoolConsulting": "Consulenza per Scuole",
         "other": "Altro oggetto"
       },
       "message": "Messaggio",

@@ -185,16 +185,6 @@
         "艺术表达",
         "雕塑和创作"
       ]
-    },
-    "schoolConsulting": {
-      "title": "学校咨询",
-      "description": "支持蒙台梭利学校的创建和发展，从构思到实施。",
-      "features": [
-        "学校开办",
-        "教学定义",
-        "团队培训",
-        "持续支持"
-      ]
     }
   },
   "testimonials": {
@@ -304,7 +294,6 @@
         "yoga": "儿童瑜伽",
         "nature": "自然项目",
         "cultural": "文化体验",
-        "schoolConsulting": "学校咨询",
         "other": "其他主题"
       },
       "message": "信息",
