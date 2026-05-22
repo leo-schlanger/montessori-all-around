@@ -110,6 +110,8 @@
     },
     "experience": {
       "title": "Experiência Profissional",
+      "showMore": "Ver todas as {{count}} posições",
+      "showLess": "Ver menos",
       "positions": [
         {
           "role": "Guia Montessori / Professora Principal",

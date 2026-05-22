@@ -110,6 +110,8 @@
     },
     "experience": {
       "title": "职业经历",
+      "showMore": "查看全部{{count}}个职位",
+      "showLess": "收起",
       "positions": [
         {"role": "蒙台梭利指导老师 / 主班教师", "company": "The Little Oaks Montessori", "location": "卡希亚斯, 葡萄牙", "period": "2025年5月 – 至今", "tasks": ["为2.5至7岁儿童提供英葡双语蒙台梭利教育。", "领导和指导助理教师。", "组织瑜伽、户外学习和夏令营活动。"]},
         {"role": "私人儿童看护 / 家庭支持", "company": "", "location": "葡萄牙", "period": "2023 – 2026", "tasks": ["为2至10岁儿童提供兼职看护。", "支持家庭日常事务包括餐食、就寝和日常组织。"]},

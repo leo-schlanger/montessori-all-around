@@ -110,6 +110,8 @@
     },
     "experience": {
       "title": "Professional Experience",
+      "showMore": "Show all {{count}} positions",
+      "showLess": "Show less",
       "positions": [
         {
           "role": "Montessori Guide / Lead Teacher",

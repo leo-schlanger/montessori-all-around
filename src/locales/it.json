@@ -110,6 +110,8 @@
     },
     "experience": {
       "title": "Esperienza Professionale",
+      "showMore": "Vedi tutte le {{count}} posizioni",
+      "showLess": "Vedi meno",
       "positions": [
         {"role": "Guida Montessori / Insegnante Principale", "company": "The Little Oaks Montessori", "location": "Caxias, Portogallo", "period": "Mag 2025 – Presente", "tasks": ["Educazione Montessori bilingue in inglese e portoghese per bambini dai 2,5 ai 7 anni.", "Leadership e mentoring di insegnanti assistenti.", "Facilitazione di yoga, apprendimento all'aperto e attività di campo estivo."]},
         {"role": "Assistenza Infantile Privata / Supporto Familiare", "company": "", "location": "Portogallo", "period": "2023 – 2026", "tasks": ["Assistenza infantile part-time per bambini dai 2 ai 10 anni.", "Supporto alle routine domestiche inclusi pasti, ora di dormire e organizzazione quotidiana."]},
