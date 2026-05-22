@@ -5,11 +5,11 @@ type RGB = [number, number, number];
 const CORAL: RGB = [224, 122, 95];
 const DARK: RGB = [55, 55, 55];
 const GRAY: RGB = [120, 120, 120];
-const LIGHT_BG: RGB = [250, 245, 240];
-
 const PW = 210;
-const MARGIN = 20;
+const PH = 297;
+const MARGIN = 18;
 const W = PW - 2 * MARGIN;
+const BOTTOM = PH - MARGIN;
 
 function strip(html: string): string {
   return html.replace(/<[^>]*>/g, "");
@@ -31,7 +31,6 @@ function formatDate(lang: string): string {
   });
 }
 
-/** Load image, crop to portrait (top-center) and return as JPEG base64 */
 async function loadCroppedPhoto(
   url: string,
   targetRatio = 4 / 5,
@@ -53,30 +52,35 @@ async function loadCroppedPhoto(
       cropW = sh * targetRatio;
     }
     const cropX = (sw - cropW) / 2;
-    const cropY = 0;
 
     const canvas = document.createElement("canvas");
     canvas.width = 400;
     canvas.height = 500;
     const ctx = canvas.getContext("2d")!;
-    ctx.drawImage(img, cropX, cropY, cropW, cropH, 0, 0, 400, 500);
+    ctx.drawImage(img, cropX, 0, cropW, cropH, 0, 0, 400, 500);
     return canvas.toDataURL("image/jpeg", 0.85);
   } catch {
     return null;
   }
 }
 
+interface Position {
+  role: string;
+  company: string;
+  location: string;
+  period: string;
+  tasks: string[];
+}
+
 export async function generateCV(t: TFunction, lang: string) {
   const { default: jsPDF } = await import("jspdf");
 
-  // Helvetica doesn't support CJK — fall back to English for Chinese
   const o = lang === "zh" ? { lng: "en" } : {};
-
   const doc = new jsPDF("p", "mm", "a4");
   let y = MARGIN;
 
   const checkPage = (need: number) => {
-    if (y + need > 297 - MARGIN) {
+    if (y + need > BOTTOM) {
       doc.addPage();
       y = MARGIN;
     }
@@ -89,13 +93,13 @@ export async function generateCV(t: TFunction, lang: string) {
     size: number,
     color: RGB,
     bold = false,
-    lineH = 4.2,
+    lineH = 4,
   ) => {
     doc.setFont("helvetica", bold ? "bold" : "normal");
     doc.setFontSize(size);
     doc.setTextColor(...color);
     const lines = doc.splitTextToSize(text, maxW) as string[];
-    checkPage(lines.length * lineH + 2);
+    checkPage(lines.length * lineH + 1);
     for (const line of lines) {
       doc.text(line, x, y);
       y += lineH;
@@ -103,132 +107,77 @@ export async function generateCV(t: TFunction, lang: string) {
   };
 
   const sectionTitle = (title: string) => {
-    checkPage(14);
-    y += 3;
+    checkPage(12);
+    y += 2;
     doc.setDrawColor(...CORAL);
-    doc.setLineWidth(0.8);
-    doc.line(MARGIN, y, MARGIN + 25, y);
-    y += 6;
+    doc.setLineWidth(0.7);
+    doc.line(MARGIN, y, MARGIN + 22, y);
+    y += 5;
     doc.setFont("helvetica", "bold");
-    doc.setFontSize(11);
+    doc.setFontSize(10);
     doc.setTextColor(...CORAL);
     doc.text(title.toUpperCase(), MARGIN, y);
-    y += 7;
+    y += 6;
   };
 
-  // === PHOTO (cropped to portrait) ===
+  // ============================================================
+  // PAGE 1 — Header, Profile, Strengths, Experience (start)
+  // ============================================================
+
   const photo = await loadCroppedPhoto("/roberta_carreira_perfil.jpg");
-  const photoW = 30;
-  const photoH = 37.5;
-  const textX = MARGIN + (photo ? photoW + 8 : 0);
-  const textW = W - (photo ? photoW + 8 : 0);
+  const photoW = 28;
+  const photoH = 35;
+  const textX = MARGIN + (photo ? photoW + 7 : 0);
+  const textW = W - (photo ? photoW + 7 : 0);
 
   if (photo) {
     doc.addImage(photo, "JPEG", MARGIN, y, photoW, photoH);
   }
 
-  // === NAME ===
+  // Name
   doc.setFont("helvetica", "bold");
-  doc.setFontSize(24);
+  doc.setFontSize(22);
   doc.setTextColor(...DARK);
-  doc.text(t("educator.name", o), textX, y + 9);
+  doc.text(t("educator.name", o), textX, y + 8);
 
-  // === TITLE ===
+  // Title
   doc.setFont("helvetica", "normal");
-  doc.setFontSize(10);
+  doc.setFontSize(9);
   doc.setTextColor(...CORAL);
-  const titleLines = doc.splitTextToSize(
-    t("educator.title", o),
-    textW,
-  ) as string[];
-  doc.text(titleLines, textX, y + 16);
+  const titleLines = doc.splitTextToSize(t("educator.title", o), textW) as string[];
+  doc.text(titleLines, textX, y + 14);
 
-  // === CONTACT INFO ===
-  doc.setFontSize(8.5);
+  // Contact
+  doc.setFontSize(8);
   doc.setTextColor(...GRAY);
-  doc.text(
-    "carreira.roberta@yahoo.com  |  +351 928 379 802",
-    textX,
-    y + 23,
-  );
-  doc.text(t("common.location", o), textX, y + 27);
-  doc.text("linkedin.com/in/robertacarreira", textX, y + 31);
-  doc.text("www.montessoriallaround.com", textX, y + 35);
+  doc.text("carreira.roberta@yahoo.com  |  +351 928 379 802  |  " + t("common.location", o), textX, y + 21);
+  doc.text("linkedin.com/in/robertacarreira  |  www.montessoriallaround.com", textX, y + 25);
 
-  y += photoH + 6;
+  y += photoH + 4;
 
-  // === HEADER LINE ===
+  // Header line
   doc.setDrawColor(...CORAL);
-  doc.setLineWidth(0.8);
+  doc.setLineWidth(0.7);
   doc.line(MARGIN, y, PW - MARGIN, y);
-  y += 8;
+  y += 6;
 
   // === PROFESSIONAL PROFILE ===
   sectionTitle(t("educator.profile.title", o));
-  const bios = [
-    strip(t("educator.profile.bio1", o)),
-    strip(t("educator.profile.bio2", o)),
-    strip(t("educator.profile.bio3", o)),
-  ];
+  const bios = [strip(t("educator.profile.bio1", o)), strip(t("educator.profile.bio2", o))];
   for (const bio of bios) {
-    addWrapped(bio, MARGIN, W, 9.5, DARK, false, 4);
-    y += 1.5;
-  }
-  y += 2;
-
-  // === KEY HIGHLIGHTS BAR ===
-  checkPage(18);
-  const hlH = 14;
-  doc.setFillColor(...LIGHT_BG);
-  doc.roundedRect(MARGIN, y, W, hlH, 3, 3, "F");
-
-  const hlData = [
-    { value: "+20", label: t("educator.highlights.experience", o) },
-    { value: "4", label: t("educator.highlights.countries", o) },
-    { value: "AMS", label: t("educator.highlights.certification", o) },
-    { value: "6", label: t("educator.highlights.languages", o) },
-  ];
-  const hlW = W / 4;
-
-  for (let i = 0; i < hlData.length; i++) {
-    const cx = MARGIN + hlW * i + hlW / 2;
-    doc.setFont("helvetica", "bold");
-    doc.setFontSize(14);
-    doc.setTextColor(...CORAL);
-    doc.text(hlData[i].value, cx, y + 6, { align: "center" });
-    doc.setFont("helvetica", "normal");
-    doc.setFontSize(6.5);
-    doc.setTextColor(...GRAY);
-    doc.text(hlData[i].label, cx, y + 10.5, { align: "center" });
-  }
-  y += hlH + 6;
-
-  // === CERTIFICATIONS ===
-  sectionTitle(t("educator.certifications.title", o));
-  const certs = t("educator.certifications.items", {
-    ...o,
-    returnObjects: true,
-  }) as string[];
-  for (const cert of certs) {
-    checkPage(10);
-    doc.setFillColor(...CORAL);
-    doc.circle(MARGIN + 2, y - 1, 0.8, "F");
-    addWrapped(cert, MARGIN + 6, W - 8, 9, DARK, false, 3.8);
+    addWrapped(bio, MARGIN, W, 9, DARK, false, 3.8);
     y += 1;
   }
-  y += 2;
+  y += 1;
 
-  // === EXPERTISE (2 columns) ===
+  // === CORE STRENGTHS (2 columns) ===
   sectionTitle(t("educator.expertise.title", o));
-  const skills = t("educator.expertise.items", {
-    ...o,
-    returnObjects: true,
-  }) as string[];
-  const colW = (W - 8) / 2;
+  const skills = t("educator.expertise.items", { ...o, returnObjects: true }) as string[];
+  const colW = (W - 6) / 2;
   const half = Math.ceil(skills.length / 2);
 
   doc.setFont("helvetica", "normal");
-  doc.setFontSize(8.5);
+  doc.setFontSize(8);
   doc.setTextColor(...DARK);
 
   const leftItems = skills.slice(0, half);
@@ -237,76 +186,122 @@ export async function generateCV(t: TFunction, lang: string) {
   let leftY = y;
   for (const skill of leftItems) {
     doc.setFillColor(...CORAL);
-    doc.circle(MARGIN + 2, leftY - 1, 0.8, "F");
-    const lines = doc.splitTextToSize(skill, colW - 8) as string[];
-    doc.text(lines, MARGIN + 6, leftY);
-    leftY += lines.length * 3.6 + 2;
+    doc.circle(MARGIN + 1.5, leftY - 0.8, 0.7, "F");
+    const lines = doc.splitTextToSize(skill, colW - 6) as string[];
+    doc.text(lines, MARGIN + 5, leftY);
+    leftY += lines.length * 3.4 + 1.5;
   }
 
   let rightY = y;
-  const rx = MARGIN + colW + 8;
+  const rxCol = MARGIN + colW + 6;
   for (const skill of rightItems) {
     doc.setFillColor(...CORAL);
-    doc.circle(rx, rightY - 1, 0.8, "F");
-    const lines = doc.splitTextToSize(skill, colW - 8) as string[];
-    doc.text(lines, rx + 4, rightY);
-    rightY += lines.length * 3.6 + 2;
+    doc.circle(rxCol, rightY - 0.8, 0.7, "F");
+    const lines = doc.splitTextToSize(skill, colW - 6) as string[];
+    doc.text(lines, rxCol + 3.5, rightY);
+    rightY += lines.length * 3.4 + 1.5;
   }
 
-  y = Math.max(leftY, rightY) + 2;
+  y = Math.max(leftY, rightY) + 1;
+
+  // === PROFESSIONAL EXPERIENCE ===
+  sectionTitle(t("educator.experience.title", o));
+  const positions = t("educator.experience.positions", { ...o, returnObjects: true }) as Position[];
+
+  for (const pos of positions) {
+    checkPage(14);
+
+    // Role
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(9);
+    doc.setTextColor(...DARK);
+    const roleLines = doc.splitTextToSize(pos.role, W) as string[];
+    doc.text(roleLines, MARGIN, y);
+    y += roleLines.length * 3.5;
+
+    // Company | Location | Period
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(8);
+    doc.setTextColor(...GRAY);
+    const meta = [pos.company, pos.location, pos.period].filter(Boolean).join(" | ");
+    doc.text(meta, MARGIN, y);
+    y += 3.8;
+
+    // Tasks
+    if (pos.tasks.length > 0) {
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(8);
+      doc.setTextColor(...DARK);
+      for (const task of pos.tasks) {
+        checkPage(6);
+        const taskLines = doc.splitTextToSize(task, W - 6) as string[];
+        doc.setFillColor(...CORAL);
+        doc.circle(MARGIN + 1.5, y - 0.8, 0.5, "F");
+        doc.text(taskLines, MARGIN + 5, y);
+        y += taskLines.length * 3.2 + 0.8;
+      }
+    }
+
+    y += 2;
+  }
+
+  // === EDUCATION & TRAINING ===
+  sectionTitle(t("educator.certifications.title", o));
+  const certs = t("educator.certifications.items", { ...o, returnObjects: true }) as string[];
+  for (const cert of certs) {
+    checkPage(8);
+    doc.setFillColor(...CORAL);
+    doc.circle(MARGIN + 1.5, y - 0.8, 0.7, "F");
+    addWrapped(cert, MARGIN + 5, W - 7, 8.5, DARK, false, 3.5);
+    y += 0.8;
+  }
+  y += 1;
 
   // === LANGUAGES ===
   sectionTitle(t("educator.languages.title", o));
-  const languages = t("educator.languages.items", {
-    ...o,
-    returnObjects: true,
-  }) as string[];
-
+  const languages = t("educator.languages.items", { ...o, returnObjects: true }) as string[];
   doc.setFont("helvetica", "normal");
-  doc.setFontSize(9);
+  doc.setFontSize(8.5);
   doc.setTextColor(...DARK);
-
-  // Display as inline tags
   const langLine = languages.join("   |   ");
   const langLines = doc.splitTextToSize(langLine, W) as string[];
   checkPage(langLines.length * 4 + 2);
   for (const line of langLines) {
     doc.text(line, MARGIN, y);
-    y += 4.5;
+    y += 4;
   }
-  y += 2;
+  y += 1;
 
-  // === INTERNATIONAL EXPERIENCE ===
-  sectionTitle(t("educator.international.title", o));
-  const countries = t("educator.international.countries", {
-    ...o,
-    returnObjects: true,
-  }) as string[];
-
-  doc.setFont("helvetica", "bold");
-  doc.setFontSize(10);
+  // === DIGITAL SKILLS ===
+  sectionTitle(t("educator.digitalSkills.title", o));
+  const dSkills = t("educator.digitalSkills.items", { ...o, returnObjects: true }) as string[];
+  doc.setFont("helvetica", "normal");
+  doc.setFontSize(8.5);
   doc.setTextColor(...DARK);
-  doc.text(countries.join("   |   "), MARGIN, y);
-  y += 5;
+  const dsLine = dSkills.join("   |   ");
+  const dsLines = doc.splitTextToSize(dsLine, W) as string[];
+  checkPage(dsLines.length * 4 + 2);
+  for (const line of dsLines) {
+    doc.text(line, MARGIN, y);
+    y += 4;
+  }
 
-  addWrapped(t("educator.international.description", o), MARGIN, W, 9, GRAY);
-
-  // === FOOTER ===
-  const footerY = 297 - MARGIN + 5;
-  doc.setDrawColor(210, 210, 210);
-  doc.setLineWidth(0.3);
-  doc.line(MARGIN, footerY - 5, PW - MARGIN, footerY - 5);
-  doc.setFont("helvetica", "italic");
-  doc.setFontSize(7);
-  doc.setTextColor(...GRAY);
-
+  // === FOOTER on all pages ===
+  const totalPages = doc.getNumberOfPages();
   const date = formatDate(lang);
-  doc.text(
-    `${date}  |  Montessori All Around  |  www.montessoriallaround.com`,
-    PW / 2,
-    footerY,
-    { align: "center" },
-  );
+  const footerText = `${date}  |  Montessori All Around  |  www.montessoriallaround.com`;
+
+  for (let p = 1; p <= totalPages; p++) {
+    doc.setPage(p);
+    const fy = PH - MARGIN + 5;
+    doc.setDrawColor(210, 210, 210);
+    doc.setLineWidth(0.3);
+    doc.line(MARGIN, fy - 5, PW - MARGIN, fy - 5);
+    doc.setFont("helvetica", "italic");
+    doc.setFontSize(7);
+    doc.setTextColor(...GRAY);
+    doc.text(footerText, PW / 2, fy, { align: "center" });
+  }
 
   doc.save(`CV_Roberta_Carreira_${lang.toUpperCase()}.pdf`);
 }

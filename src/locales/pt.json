@@ -59,7 +59,7 @@
   "educator": {
     "tag": "A Educadora",
     "name": "Roberta Carreira",
-    "title": "Educadora Montessori Internacional e Líder Pedagógica",
+    "title": "Educadora Montessori | Professora de Educação Infantil | Líder Pedagógica",
     "highlights": {
       "experience": "Anos de Experiência",
       "countries": "Países",
@@ -75,12 +75,14 @@
     "certifications": {
       "title": "Formação e Certificações",
       "items": [
-        "Certificação American Montessori Society (AMS/MACTE) - Seton Montessori Institute, Chicago",
-        "Montessori Orientation (AMI) - Infant & Toddler - Lisboa",
-        "Professora de Yoga & Mindfulness para Crianças - Yoga Maya Kids International",
-        "Licenciatura em Belas-Artes - Pintura, cum laude - Perugia, Itália",
-        "American TESOL - Certificação de 120 horas",
-        "Emergency First Aid at Work - Válido até 2028"
+        "Orientação Montessori (AMI) - Infant & Toddler - Lisboa, Portugal (2023)",
+        "Certificação American Montessori Society (AMS/MACTE) - Seton Montessori Institute, Chicago, EUA (2011–2013)",
+        "International Centre of Maria Montessori (ONM) - Diploma de Early Childhood / Pré-Escolar",
+        "Licenciatura em Belas-Artes - Pintura, \"Pietro Vannucci\" - Perugia, Itália (2000–2006), 110/110 cum laude",
+        "Certificado de Formação Montessori - Perugia, Itália (2004–2005)",
+        "Emergency First Aid at Work - Sintra, Portugal (2025), válido até abril de 2028",
+        "American TESOL - Certificação de 120 horas - Xangai, China (2014)",
+        "Professora de Yoga & Mindfulness para Crianças - Yoga Maya Kids International (2022)"
       ]
     },
     "expertise": {
@@ -106,6 +108,107 @@
       ],
       "description": "Incluindo escolas de referência como Montessori School of Shanghai, The Little Oaks Montessori, Boundless Life e Nido Montessori Lisboa."
     },
+    "experience": {
+      "title": "Experiência Profissional",
+      "positions": [
+        {
+          "role": "Guia Montessori / Professora Principal",
+          "company": "The Little Oaks Montessori",
+          "location": "Caxias, Portugal",
+          "period": "Mai 2025 – Presente",
+          "tasks": [
+            "Educação Montessori bilingue em inglês e português para crianças dos 2.5 aos 7 anos.",
+            "Liderança e mentoria de professoras assistentes, mantendo um ambiente de sala de alta qualidade.",
+            "Facilitação de yoga, aprendizagem ao ar livre, visitas de estudo e atividades de campo de férias."
+          ]
+        },
+        {
+          "role": "Prestadora de Cuidados Infantis Privados / Apoio Familiar",
+          "company": "",
+          "location": "Portugal",
+          "period": "2023 – 2026",
+          "tasks": [
+            "Cuidados infantis a tempo parcial para crianças dos 2 aos 10 anos, incluindo noites e pernoitas ocasionais.",
+            "Apoio nas rotinas domésticas incluindo refeições, hora de dormir, apoio ao estudo, brincadeiras e organização diária."
+          ]
+        },
+        {
+          "role": "Guia Montessori / Professora Principal",
+          "company": "Boundless Life",
+          "location": "Sintra, Portugal",
+          "period": "Ago 2023 – Abr 2025",
+          "tasks": [
+            "Orientação de crianças dos 3.5 aos 7 anos num ambiente inspirado em Montessori e Forest School.",
+            "Concepção de experiências de aprendizagem centradas na criança, baseadas na observação."
+          ]
+        },
+        {
+          "role": "Diretora Pedagógica | Guia Montessori | Professora de Inglês e Yoga",
+          "company": "Nido Montessori Lisboa",
+          "location": "Lisboa, Portugal",
+          "period": "Jul 2022 – Ago 2023",
+          "tasks": [
+            "Coordenação pedagógica para a Comunidade de Bebés e Toddlers.",
+            "Experiências de língua inglesa, sessões de yoga e workshops para pais."
+          ]
+        },
+        {
+          "role": "Guia Montessori / Professora Principal | Diretora Pedagógica",
+          "company": "Escola Montessori São Lourenço",
+          "location": "Lisboa, Portugal",
+          "period": "Set 2020 – Jul 2021",
+          "tasks": [
+            "Sala Montessori para crianças dos 2.5 aos 6 anos.",
+            "Apoio à qualidade educativa e alinhamento pedagógico como Diretora Pedagógica."
+          ]
+        },
+        {
+          "role": "Guia Montessori / Professora Principal | Professora de Arte | Coordenadora de Professores",
+          "company": "Montessori School of Shanghai",
+          "location": "Xangai, China",
+          "period": "Ago 2010 – Jul 2020",
+          "tasks": [
+            "Salas Montessori para crianças dos 2.5 aos 7 anos num contexto escolar internacional.",
+            "Educação artística para crianças dos 3 aos 7 anos.",
+            "Coordenação de professores, apoiando comunicação, organização e consistência pedagógica."
+          ]
+        },
+        {
+          "role": "Guia Montessori / Professora de Yoga e Arte",
+          "company": "Montessori Eagles International",
+          "location": "Maui, Hawaii, EUA",
+          "period": "Jun 2014 – Jul 2014",
+          "tasks": [
+            "Apoio a programas de verão Montessori para crianças dos 2 aos 6 anos com sessões de Yoga e Arte."
+          ]
+        },
+        {
+          "role": "Professora Principal Montessori",
+          "company": "Sunrise Montessori Kindergarten",
+          "location": "Xangai, China",
+          "period": "Set 2008 – Jun 2010",
+          "tasks": [
+            "Sala Montessori para crianças dos 2 aos 4 anos e professora de campo de férias."
+          ]
+        },
+        {
+          "role": "Guia Montessori / Professora de Inglês (EFL)",
+          "company": "Shanghai Montessori Kindergarten",
+          "location": "Xangai, China",
+          "period": "Ago 2007 – Jul 2008",
+          "tasks": [
+            "Atividades de sala Montessori e ensino de Inglês como Língua Estrangeira (EFL)."
+          ]
+        },
+        {
+          "role": "Tutora de Workshops de Arte Criativa",
+          "company": "Casina di Raffaelo",
+          "location": "Roma, Itália",
+          "period": "2006",
+          "tasks": []
+        }
+      ]
+    },
     "downloadCV": "Descarregar CV",
     "languages": {
       "title": "Idiomas",
@@ -113,10 +216,14 @@
         "Português (Nativo)",
         "Inglês (Fluente)",
         "Italiano (Fluente)",
-        "Espanhol",
-        "Francês",
-        "Chinês Mandarim"
+        "Espanhol (Muito Bom)",
+        "Chinês Mandarim (Básico)",
+        "Francês (Básico)"
       ]
+    },
+    "digitalSkills": {
+      "title": "Competências Digitais",
+      "items": ["Microsoft Office", "Mac OS", "Toddle", "Slack", "Bulb", "Kinteract", "Plataformas de documentação educativa"]
     }
   },
   "methodology": {

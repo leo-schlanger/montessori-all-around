@@ -59,7 +59,7 @@
   "educator": {
     "tag": "教育者",
     "name": "Roberta Carreira",
-    "title": "国际蒙台梭利教育者和教学领导者",
+    "title": "蒙台梭利教育者 | 幼儿教师 | 教学领导者",
     "highlights": {
       "experience": "年经验",
       "countries": "个国家",
@@ -75,12 +75,14 @@
     "certifications": {
       "title": "培训和认证",
       "items": [
-        "美国蒙台梭利协会认证 (AMS/MACTE) - 芝加哥Seton蒙台梭利学院",
-        "AMI蒙台梭利婴幼儿方向培训 - 里斯本",
-        "儿童瑜伽和正念教师 - Yoga Maya Kids International",
-        "美术学士学位 - 绘画专业，优等 - 意大利佩鲁贾",
-        "American TESOL - 120小时认证",
-        "急救证书 - 有效期至2028年"
+        "AMI蒙台梭利婴幼儿方向培训 – 里斯本, 葡萄牙 (2023)",
+        "美国蒙台梭利协会认证 (AMS/MACTE) – 芝加哥Seton蒙台梭利学院, 美国 (2011–2013)",
+        "国际玛利亚蒙台梭利中心 (ONM) – 幼儿教育文凭 / 学前教育",
+        "美术学士学位 – 绘画, \"Pietro Vannucci\" – 佩鲁贾, 意大利 (2000–2006), 110/110 最优等",
+        "蒙台梭利教师培训证书 – 佩鲁贾, 意大利 (2004–2005)",
+        "急救证书 – 辛特拉, 葡萄牙 (2025), 有效期至2028年4月",
+        "American TESOL – 120小时认证 – 上海, 中国 (2014)",
+        "儿童瑜伽和正念教师 – Yoga Maya Kids International (2022)"
       ]
     },
     "expertise": {
@@ -106,17 +108,29 @@
       ],
       "description": "包括上海蒙台梭利学校、The Little Oaks Montessori、Boundless Life和里斯本Nido Montessori等知名学校。"
     },
+    "experience": {
+      "title": "职业经历",
+      "positions": [
+        {"role": "蒙台梭利指导老师 / 主班教师", "company": "The Little Oaks Montessori", "location": "卡希亚斯, 葡萄牙", "period": "2025年5月 – 至今", "tasks": ["为2.5至7岁儿童提供英葡双语蒙台梭利教育。", "领导和指导助理教师。", "组织瑜伽、户外学习和夏令营活动。"]},
+        {"role": "私人儿童看护 / 家庭支持", "company": "", "location": "葡萄牙", "period": "2023 – 2026", "tasks": ["为2至10岁儿童提供兼职看护。", "支持家庭日常事务包括餐食、就寝和日常组织。"]},
+        {"role": "蒙台梭利指导老师 / 主班教师", "company": "Boundless Life", "location": "辛特拉, 葡萄牙", "period": "2023年8月 – 2025年4月", "tasks": ["在蒙台梭利和森林学校环境中指导3.5至7岁儿童。", "设计以儿童为中心的学习体验。"]},
+        {"role": "教学总监 | 蒙台梭利指导老师 | 英语和瑜伽教师", "company": "Nido Montessori Lisboa", "location": "里斯本, 葡萄牙", "period": "2022年7月 – 2023年8月", "tasks": ["负责婴幼儿社区的教学协调。", "英语体验、瑜伽课程和家长工作坊。"]},
+        {"role": "蒙台梭利指导老师 / 主班教师 | 教学总监", "company": "Escola Montessori São Lourenço", "location": "里斯本, 葡萄牙", "period": "2020年9月 – 2021年7月", "tasks": ["2.5至6岁儿童蒙台梭利课堂。", "作为教学总监支持教育质量。"]},
+        {"role": "蒙台梭利指导老师 / 主班教师 | 美术教师 | 教师协调员", "company": "Montessori School of Shanghai", "location": "上海, 中国", "period": "2010年8月 – 2020年7月", "tasks": ["国际学校环境中2.5至7岁儿童蒙台梭利课堂。", "3至7岁儿童美术教育。", "教师协调，支持沟通和教学一致性。"]},
+        {"role": "蒙台梭利指导老师 / 瑜伽和美术教师", "company": "Montessori Eagles International", "location": "茂宜岛, 夏威夷, 美国", "period": "2014年6月 – 2014年7月", "tasks": ["为2至6岁儿童提供蒙台梭利夏令营及瑜伽和美术课程。"]},
+        {"role": "蒙台梭利主班教师", "company": "Sunrise Montessori Kindergarten", "location": "上海, 中国", "period": "2008年9月 – 2010年6月", "tasks": ["2至4岁儿童蒙台梭利课堂及夏令营教师。"]},
+        {"role": "蒙台梭利指导老师 / 英语教师 (EFL)", "company": "Shanghai Montessori Kindergarten", "location": "上海, 中国", "period": "2007年8月 – 2008年7月", "tasks": ["蒙台梭利课堂活动及英语作为外语教学。"]},
+        {"role": "创意美术工作坊导师", "company": "Casina di Raffaelo", "location": "罗马, 意大利", "period": "2006", "tasks": []}
+      ]
+    },
     "downloadCV": "下载简历",
     "languages": {
       "title": "语言能力",
-      "items": [
-        "葡萄牙语（母语）",
-        "英语（流利）",
-        "意大利语（流利）",
-        "西班牙语",
-        "法语",
-        "中文普通话"
-      ]
+      "items": ["葡萄牙语（母语）", "英语（流利）", "意大利语（流利）", "西班牙语（良好）", "中文普通话（基础）", "法语（基础）"]
+    },
+    "digitalSkills": {
+      "title": "数字技能",
+      "items": ["Microsoft Office", "Mac OS", "Toddle", "Slack", "Bulb", "Kinteract", "教育文档平台"]
     }
   },
   "methodology": {

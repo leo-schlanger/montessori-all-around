@@ -59,7 +59,7 @@
   "educator": {
     "tag": "L'Éducatrice",
     "name": "Roberta Carreira",
-    "title": "Éducatrice Montessori Internationale et Leader Pédagogique",
+    "title": "Éducatrice Montessori | Enseignante Petite Enfance | Leader Pédagogique",
     "highlights": {
       "experience": "Années d'Expérience",
       "countries": "Pays",
@@ -75,12 +75,14 @@
     "certifications": {
       "title": "Formation et Certifications",
       "items": [
-        "Certification American Montessori Society (AMS/MACTE) - Seton Montessori Institute, Chicago",
-        "Orientation Montessori (AMI) - Nourrissons et Tout-petits - Lisbonne",
-        "Professeur de Yoga et Pleine Conscience pour Enfants - Yoga Maya Kids International",
-        "Licence en Beaux-Arts - Peinture, cum laude - Pérouse, Italie",
-        "American TESOL - Certification de 120 heures",
-        "Premiers Secours - Valide jusqu'en 2028"
+        "Orientation Montessori (AMI) – Nourrissons et Tout-petits – Lisbonne, Portugal (2023)",
+        "Certification American Montessori Society (AMS/MACTE) – Seton Montessori Institute, Chicago, USA (2011–2013)",
+        "International Centre of Maria Montessori (ONM) – Diplôme Petite Enfance / Préscolaire",
+        "Licence en Beaux-Arts – Peinture, \"Pietro Vannucci\" – Pérouse, Italie (2000–2006), 110/110 cum laude",
+        "Certificat de Formation Montessori – Pérouse, Italie (2004–2005)",
+        "Premiers Secours – Sintra, Portugal (2025), valide jusqu'en avril 2028",
+        "American TESOL – Certification de 120 heures – Shanghai, Chine (2014)",
+        "Professeur de Yoga et Pleine Conscience pour Enfants – Yoga Maya Kids International (2022)"
       ]
     },
     "expertise": {
@@ -106,17 +108,29 @@
       ],
       "description": "Y compris des écoles de référence comme Montessori School of Shanghai, The Little Oaks Montessori, Boundless Life et Nido Montessori Lisbonne."
     },
+    "experience": {
+      "title": "Expérience Professionnelle",
+      "positions": [
+        {"role": "Guide Montessori / Enseignante Principale", "company": "The Little Oaks Montessori", "location": "Caxias, Portugal", "period": "Mai 2025 – Présent", "tasks": ["Éducation Montessori bilingue en anglais et portugais pour enfants de 2,5 à 7 ans.", "Direction et mentorat d'enseignantes assistantes.", "Animation de yoga, apprentissage en plein air et activités de camp d'été."]},
+        {"role": "Prestataire de Garde d'Enfants / Soutien Familial", "company": "", "location": "Portugal", "period": "2023 – 2026", "tasks": ["Garde d'enfants à temps partiel pour enfants de 2 à 10 ans.", "Soutien aux routines familiales incluant repas, coucher et organisation quotidienne."]},
+        {"role": "Guide Montessori / Enseignante Principale", "company": "Boundless Life", "location": "Sintra, Portugal", "period": "Août 2023 – Avr 2025", "tasks": ["Accompagnement d'enfants de 3,5 à 7 ans dans un environnement Montessori et Forest School.", "Conception d'expériences d'apprentissage centrées sur l'enfant."]},
+        {"role": "Directrice Pédagogique | Guide Montessori | Prof. d'Anglais et Yoga", "company": "Nido Montessori Lisboa", "location": "Lisbonne, Portugal", "period": "Juil 2022 – Août 2023", "tasks": ["Coordination pédagogique pour la Communauté Nourrissons et Tout-petits.", "Expériences en anglais, sessions de yoga et ateliers pour parents."]},
+        {"role": "Guide Montessori / Enseignante Principale | Directrice Pédagogique", "company": "Escola Montessori São Lourenço", "location": "Lisbonne, Portugal", "period": "Sept 2020 – Juil 2021", "tasks": ["Classe Montessori pour enfants de 2,5 à 6 ans.", "Soutien à la qualité éducative en tant que Directrice Pédagogique."]},
+        {"role": "Guide Montessori / Enseignante Principale | Prof. d'Art | Coordinatrice", "company": "Montessori School of Shanghai", "location": "Shanghai, Chine", "period": "Août 2010 – Juil 2020", "tasks": ["Classes Montessori pour enfants de 2,5 à 7 ans en contexte international.", "Éducation artistique pour enfants de 3 à 7 ans.", "Coordination des enseignants et cohérence pédagogique."]},
+        {"role": "Guide Montessori / Prof. de Yoga et Art", "company": "Montessori Eagles International", "location": "Maui, Hawaii, USA", "period": "Juin 2014 – Juil 2014", "tasks": ["Programmes d'été Montessori pour enfants de 2 à 6 ans avec Yoga et Art."]},
+        {"role": "Enseignante Principale Montessori", "company": "Sunrise Montessori Kindergarten", "location": "Shanghai, Chine", "period": "Sept 2008 – Juin 2010", "tasks": ["Classe Montessori pour enfants de 2 à 4 ans et enseignante de camp d'été."]},
+        {"role": "Guide Montessori / Prof. d'Anglais (EFL)", "company": "Shanghai Montessori Kindergarten", "location": "Shanghai, Chine", "period": "Août 2007 – Juil 2008", "tasks": ["Activités Montessori et enseignement de l'Anglais Langue Étrangère."]},
+        {"role": "Tutrice d'Ateliers d'Art Créatif", "company": "Casina di Raffaelo", "location": "Rome, Italie", "period": "2006", "tasks": []}
+      ]
+    },
     "downloadCV": "Télécharger CV",
     "languages": {
       "title": "Langues",
-      "items": [
-        "Portugais (Langue maternelle)",
-        "Anglais (Courant)",
-        "Italien (Courant)",
-        "Espagnol",
-        "Français",
-        "Chinois Mandarin"
-      ]
+      "items": ["Portugais (Langue maternelle)", "Anglais (Courant)", "Italien (Courant)", "Espagnol (Très bon)", "Chinois Mandarin (Notions)", "Français (Notions)"]
+    },
+    "digitalSkills": {
+      "title": "Compétences Numériques",
+      "items": ["Microsoft Office", "Mac OS", "Toddle", "Slack", "Bulb", "Kinteract", "Plateformes de documentation éducative"]
     }
   },
   "methodology": {

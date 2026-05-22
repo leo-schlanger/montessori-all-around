@@ -59,7 +59,7 @@
   "educator": {
     "tag": "The Educator",
     "name": "Roberta Carreira",
-    "title": "International Montessori Educator and Pedagogical Leader",
+    "title": "Montessori Educator | Early Years Teacher | Pedagogical Leader",
     "highlights": {
       "experience": "Years of Experience",
       "countries": "Countries",
@@ -75,12 +75,14 @@
     "certifications": {
       "title": "Training and Certifications",
       "items": [
-        "American Montessori Society Certification (AMS/MACTE) - Seton Montessori Institute, Chicago",
-        "Montessori Orientation (AMI) - Infant & Toddler - Lisbon",
-        "Children's Yoga & Mindfulness Teacher - Yoga Maya Kids International",
-        "Bachelor's Degree in Fine Arts - Painting, cum laude - Perugia, Italy",
-        "American TESOL - 120 hours Certification",
-        "Emergency First Aid at Work - Valid until 2028"
+        "Montessori Orientation (AMI) – Infant & Toddler – Lisbon, Portugal (2023)",
+        "American Montessori Society Certificate (AMS/MACTE) – Seton Montessori Institute, Chicago, USA (2011–2013)",
+        "International Centre of Maria Montessori (ONM) – Early Childhood Diploma / Preschool",
+        "Bachelor of Fine Arts – Painting, \"Pietro Vannucci\" – Perugia, Italy (2000–2006), 110/110 cum laude",
+        "Montessori Teacher Training Certificate – Perugia, Italy (2004–2005)",
+        "Emergency First Aid at Work – Sintra, Portugal (2025), valid until April 2028",
+        "American TESOL – 120 Hours In-Class Certification – Shanghai, China (2014)",
+        "Yoga & Mindfulness Teacher for Children – Yoga Maya Kids International (2022)"
       ]
     },
     "expertise": {
@@ -106,6 +108,107 @@
       ],
       "description": "Including leading schools such as Montessori School of Shanghai, The Little Oaks Montessori, Boundless Life and Nido Montessori Lisbon."
     },
+    "experience": {
+      "title": "Professional Experience",
+      "positions": [
+        {
+          "role": "Montessori Guide / Lead Teacher",
+          "company": "The Little Oaks Montessori",
+          "location": "Caxias, Portugal",
+          "period": "May 2025 – Present",
+          "tasks": [
+            "Deliver bilingual Montessori education in English and Portuguese for children aged 2.5–7.",
+            "Lead and mentor assistant teachers while maintaining a high-quality classroom environment.",
+            "Facilitate yoga, outdoor learning, field trips, and summer camp activities."
+          ]
+        },
+        {
+          "role": "Private Childcare Provider / Family Support",
+          "company": "",
+          "location": "Portugal",
+          "period": "2023 – 2026",
+          "tasks": [
+            "Provided part-time childcare for children aged 2–10, including evening and occasional overnight care.",
+            "Supported home routines including meals, bedtime, study support, play, and daily organisation."
+          ]
+        },
+        {
+          "role": "Montessori Guide / Lead Teacher",
+          "company": "Boundless Life",
+          "location": "Sintra, Portugal",
+          "period": "Aug 2023 – Apr 2025",
+          "tasks": [
+            "Guided children aged 3.5–7 in a Montessori and Forest School-inspired environment.",
+            "Designed child-centred, observation-based learning experiences and supported development."
+          ]
+        },
+        {
+          "role": "Pedagogical Director | Montessori Guide | English & Yoga Teacher",
+          "company": "Nido Montessori Lisboa",
+          "location": "Lisbon, Portugal",
+          "period": "Jul 2022 – Aug 2023",
+          "tasks": [
+            "Led pedagogical coordination for the Infant and Toddler Community.",
+            "Delivered English language experiences, yoga sessions, and parent workshops."
+          ]
+        },
+        {
+          "role": "Montessori Guide / Lead Teacher | Pedagogical Director",
+          "company": "Escola Montessori São Lourenço",
+          "location": "Lisbon, Portugal",
+          "period": "Sept 2020 – Jul 2021",
+          "tasks": [
+            "Led a Montessori classroom for children aged 2.5–6.",
+            "Supported educational quality and pedagogical alignment as Pedagogical Director."
+          ]
+        },
+        {
+          "role": "Montessori Guide / Lead Teacher | Art Teacher | Teacher Coordinator",
+          "company": "Montessori School of Shanghai",
+          "location": "Shanghai, China",
+          "period": "Aug 2010 – Jul 2020",
+          "tasks": [
+            "Led Montessori classrooms for children aged 2.5–7 in an international school setting.",
+            "Delivered art education for children aged 3–7 and supported holistic development.",
+            "Served as Teacher Coordinator, supporting staff communication and pedagogical consistency."
+          ]
+        },
+        {
+          "role": "Montessori Guide / Yoga & Art Teacher",
+          "company": "Montessori Eagles International",
+          "location": "Maui, Hawaii, USA",
+          "period": "Jun 2014 – Jul 2014",
+          "tasks": [
+            "Supported Montessori summer programmes for children aged 2–6 and delivered Yoga and Art sessions."
+          ]
+        },
+        {
+          "role": "Montessori Lead Teacher",
+          "company": "Sunrise Montessori Kindergarten",
+          "location": "Shanghai, China",
+          "period": "Sept 2008 – Jun 2010",
+          "tasks": [
+            "Led a Montessori classroom for children aged 2–4 and worked as Summer Camp Teacher."
+          ]
+        },
+        {
+          "role": "Montessori Guide / EFL Teacher",
+          "company": "Shanghai Montessori Kindergarten",
+          "location": "Shanghai, China",
+          "period": "Aug 2007 – Jul 2008",
+          "tasks": [
+            "Led Montessori classroom activities and taught English as a Foreign Language (EFL)."
+          ]
+        },
+        {
+          "role": "Creative Art Workshop Tutor",
+          "company": "Casina di Raffaelo",
+          "location": "Rome, Italy",
+          "period": "2006",
+          "tasks": []
+        }
+      ]
+    },
     "downloadCV": "Download CV",
     "languages": {
       "title": "Languages",
@@ -113,10 +216,14 @@
         "Portuguese (Native)",
         "English (Fluent)",
         "Italian (Fluent)",
-        "Spanish",
-        "French",
-        "Mandarin Chinese"
+        "Spanish (Very Good)",
+        "Mandarin Chinese (Basic)",
+        "French (Basic)"
       ]
+    },
+    "digitalSkills": {
+      "title": "Digital Skills",
+      "items": ["Microsoft Office", "Mac OS", "Toddle", "Slack", "Bulb", "Kinteract", "Educational documentation platforms"]
     }
   },
   "methodology": {
