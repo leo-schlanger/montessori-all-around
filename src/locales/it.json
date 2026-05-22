@@ -69,7 +69,7 @@
     "profile": {
       "title": "Profilo Professionale",
       "bio1": "Sono un'educatrice Montessori internazionale con oltre <strong>20 anni di esperienza</strong> nell'educazione della prima infanzia, avendo lavorato in <strong>Portogallo, Cina, Italia e Stati Uniti</strong>.",
-      "bio2": "Il mio percorso include la direzione e lo sviluppo di ambienti Montessori di alta qualità per bambini dai <strong>6 mesi ai 7 anni</strong>, sempre con un forte focus sull'autonomia, lo sviluppo emotivo, la creatività e l'eccellenza educativa.",
+      "bio2": "Con esperienza nella direzione e nello sviluppo di ambienti Montessori di alta qualità per bambini dai <strong>6 mesi ai 7 anni</strong>, con un profondo impegno verso la pratica Montessori autentica, nutrendo l'<strong>indipendenza, l'intelligenza emotiva, la creatività</strong> e lo sviluppo olistico del bambino.",
       "bio3": "Combino la pedagogia Montessori con la mia formazione in <strong>Belle Arti</strong>, <strong>Yoga per bambini</strong> e una profonda connessione con la natura, creando esperienze educative veramente olistiche."
     },
     "certifications": {
@@ -77,7 +77,7 @@
       "items": [
         "Orientamento Montessori (AMI) – Infant & Toddler – Lisbona, Portogallo (2023)",
         "Certificazione American Montessori Society (AMS/MACTE) – Seton Montessori Institute, Chicago, USA (2011–2013)",
-        "International Centre of Maria Montessori (ONM) – Diploma Early Childhood / Prescolare",
+        "International Centre of Maria Montessori (ONM) – Diploma Early Childhood / Prescolare – Roma, Italia",
         "Laurea in Belle Arti – Pittura, \"Pietro Vannucci\" – Perugia, Italia (2000–2006), 110/110 cum laude",
         "Certificato di Formazione Montessori – Perugia, Italia (2004–2005)",
         "Primo Soccorso – Sintra, Portogallo (2025), valido fino ad aprile 2028",
@@ -113,26 +113,128 @@
       "showMore": "Vedi tutte le {{count}} posizioni",
       "showLess": "Vedi meno",
       "positions": [
-        {"role": "Guida Montessori / Insegnante Principale", "company": "The Little Oaks Montessori", "location": "Caxias, Portogallo", "period": "Mag 2025 – Presente", "tasks": ["Educazione Montessori bilingue in inglese e portoghese per bambini dai 2,5 ai 7 anni.", "Leadership e mentoring di insegnanti assistenti.", "Facilitazione di yoga, apprendimento all'aperto e attività di campo estivo."]},
-        {"role": "Assistenza Infantile Privata / Supporto Familiare", "company": "", "location": "Portogallo", "period": "2023 – 2026", "tasks": ["Assistenza infantile part-time per bambini dai 2 ai 10 anni.", "Supporto alle routine domestiche inclusi pasti, ora di dormire e organizzazione quotidiana."]},
-        {"role": "Guida Montessori / Insegnante Principale", "company": "Boundless Life", "location": "Sintra, Portogallo", "period": "Ago 2023 – Apr 2025", "tasks": ["Accompagnamento di bambini dai 3,5 ai 7 anni in ambiente Montessori e Forest School.", "Progettazione di esperienze di apprendimento centrate sul bambino."]},
-        {"role": "Direttrice Pedagogica | Guida Montessori | Ins. di Inglese e Yoga", "company": "Nido Montessori Lisboa", "location": "Lisbona, Portogallo", "period": "Lug 2022 – Ago 2023", "tasks": ["Coordinamento pedagogico per la Comunità Neonati e Toddler.", "Esperienze in inglese, sessioni di yoga e workshop per genitori."]},
-        {"role": "Guida Montessori / Insegnante Principale | Direttrice Pedagogica", "company": "Escola Montessori São Lourenço", "location": "Lisbona, Portogallo", "period": "Set 2020 – Lug 2021", "tasks": ["Classe Montessori per bambini dai 2,5 ai 6 anni.", "Supporto alla qualità educativa come Direttrice Pedagogica."]},
-        {"role": "Guida Montessori / Insegnante Principale | Ins. di Arte | Coordinatrice", "company": "Montessori School of Shanghai", "location": "Shanghai, Cina", "period": "Ago 2010 – Lug 2020", "tasks": ["Classi Montessori per bambini dai 2,5 ai 7 anni in contesto internazionale.", "Educazione artistica per bambini dai 3 ai 7 anni.", "Coordinamento insegnanti e coerenza pedagogica."]},
-        {"role": "Guida Montessori / Ins. di Yoga e Arte", "company": "Montessori Eagles International", "location": "Maui, Hawaii, USA", "period": "Giu 2014 – Lug 2014", "tasks": ["Programmi estivi Montessori per bambini dai 2 ai 6 anni con Yoga e Arte."]},
-        {"role": "Insegnante Principale Montessori", "company": "Sunrise Montessori Kindergarten", "location": "Shanghai, Cina", "period": "Set 2008 – Giu 2010", "tasks": ["Classe Montessori per bambini dai 2 ai 4 anni e insegnante di campo estivo."]},
-        {"role": "Guida Montessori / Ins. di Inglese (EFL)", "company": "Shanghai Montessori Kindergarten", "location": "Shanghai, Cina", "period": "Ago 2007 – Lug 2008", "tasks": ["Attività Montessori e insegnamento dell'Inglese come Lingua Straniera."]},
-        {"role": "Tutrice di Workshop di Arte Creativa", "company": "Casina di Raffaelo", "location": "Roma, Italia", "period": "2006", "tasks": []}
+        {
+          "role": "Assistenza Infantile Privata / Supporto Familiare",
+          "company": "",
+          "location": "Portogallo",
+          "period": "2023 – Presente",
+          "tasks": [
+            "Assistenza infantile attenta e premurosa per bambini dai 2 ai 10 anni, inclusa assistenza serale e notturna, adattandosi alle esigenze e routine individuali di ogni bambino.",
+            "Supporto alle routine quotidiane della casa — pasti, ora di dormire, compiti e gioco — favorendo stabilità, fiducia e relazioni positive con ogni bambino."
+          ]
+        },
+        {
+          "role": "Guida Montessori / Insegnante Principale",
+          "company": "The Little Oaks Montessori",
+          "location": "Caxias, Portogallo",
+          "period": "Mag 2025 – Aprile 2026",
+          "tasks": [
+            "Educazione Montessori bilingue (inglese/portoghese) per bambini dai 2,5 ai 7 anni, creando ambienti preparati e arricchiti che favoriscono l'apprendimento autonomo e l'esplorazione gioiosa.",
+            "Leadership, mentoring e modello di migliori pratiche per le insegnanti assistenti, mantenendo una cultura di classe Montessori coerente e di alta qualità.",
+            "Progettazione e facilitazione di programmi di arricchimento tra cui yoga, apprendimento all'aperto, gite educative e attività di campo estivo che approfondiscono la connessione dei bambini con il mondo naturale."
+          ]
+        },
+        {
+          "role": "Guida Montessori / Insegnante Principale",
+          "company": "Boundless Life",
+          "location": "Sintra, Portogallo",
+          "period": "Ago 2023 – Apr 2025",
+          "tasks": [
+            "Accompagnamento di bambini dai 3,5 ai 7 anni in un ambiente ispirato a Montessori e Forest School, coltivando curiosità, resilienza e un amore duraturo per l'apprendimento.",
+            "Progettazione di esperienze di apprendimento individualizzate e basate sull'osservazione, rispettando il ritmo, gli interessi e la fase di sviluppo di ogni bambino."
+          ]
+        },
+        {
+          "role": "Direttrice Pedagogica | Guida Montessori | Ins. di Inglese e Yoga",
+          "company": "Nido Montessori Lisboa",
+          "location": "Lisbona, Portogallo",
+          "period": "Lug 2022 – Ago 2023",
+          "tasks": [
+            "Direzione delle operazioni pedagogiche della Comunità Neonati e Toddler, assicurando che gli ambienti rispettassero gli standard AMI e supportassero uno sviluppo precoce ottimale.",
+            "Erogazione di esperienze in inglese, sessioni di yoga e workshop di educazione per genitori, rafforzando le partnership familiari e la coesione comunitaria."
+          ]
+        },
+        {
+          "role": "Guida Montessori / Insegnante Principale | Direttrice Pedagogica",
+          "company": "Escola Montessori São Lourenço",
+          "location": "Lisbona, Portogallo",
+          "period": "Set 2020 – Lug 2021",
+          "tasks": [
+            "Direzione di una classe Montessori completamente preparata per bambini dai 2,5 ai 6 anni, mantenendo una pratica autentica e un ambiente di apprendimento calmo e intenzionale.",
+            "Supervisione della qualità pedagogica e dell'allineamento curricolare a livello scolastico come Direttrice Pedagogica, supportando lo sviluppo del team e la coerenza educativa."
+          ]
+        },
+        {
+          "role": "Guida Montessori / Insegnante Principale | Ins. di Arte | Coordinatrice",
+          "company": "Montessori School of Shanghai",
+          "location": "Shanghai, Cina",
+          "period": "Ago 2010 – Lug 2020",
+          "tasks": [
+            "Direzione di classi Montessori per bambini dai 2,5 ai 7 anni per un decennio in una prestigiosa scuola internazionale, costruendo una pratica profonda e coerente radicata nei principi AMI.",
+            "Progettazione e implementazione di programmi di apprendimento altamente individualizzati, conducendo osservazioni regolari e lezioni in tre tempi personalizzate per ogni bambino.",
+            "Insegnamento di arti visive per bambini dai 3 ai 7 anni, integrando creatività e autoespressione come pilastro fondamentale dello sviluppo olistico del bambino.",
+            "Ruolo di Coordinatrice degli Insegnanti, facilitando la comunicazione tra il personale, supportando l'inserimento dei nuovi arrivati e assicurando la coerenza pedagogica quotidiana nelle classi."
+          ]
+        },
+        {
+          "role": "Guida Montessori / Ins. di Yoga e Arte",
+          "company": "Montessori Eagles International",
+          "location": "Maui, Hawaii, USA",
+          "period": "Giu 2014 – Lug 2014",
+          "tasks": [
+            "Direzione di attività Montessori per bambini dai 2 ai 6 anni durante un programma di arricchimento estivo, integrando Yoga e Arti per promuovere la consapevolezza mente-corpo."
+          ]
+        },
+        {
+          "role": "Insegnante Principale Montessori",
+          "company": "Sunrise Montessori Kindergarten",
+          "location": "Shanghai, Cina",
+          "period": "Set 2008 – Giu 2010",
+          "tasks": [
+            "Direzione di una classe Montessori per bambini dai 2 ai 4 anni e coordinamento della programmazione del Campo Estivo, offrendo esperienze di apprendimento strutturate e basate sul gioco."
+          ]
+        },
+        {
+          "role": "Guida Montessori / Ins. di Inglese (EFL)",
+          "company": "Shanghai Montessori Kindergarten",
+          "location": "Shanghai, Cina",
+          "period": "Ago 2007 – Lug 2008",
+          "tasks": [
+            "Erogazione di attività di classe allineate a Montessori e insegnamento dell'Inglese come Lingua Straniera (EFL), supportando lo sviluppo bilingue nei giovani apprendenti."
+          ]
+        },
+        {
+          "role": "Tutrice di Workshop di Arte Creativa",
+          "company": "Casina di Raffaelo",
+          "location": "Roma, Italia",
+          "period": "2006",
+          "tasks": []
+        }
       ]
     },
     "downloadCV": "Scarica CV",
     "languages": {
       "title": "Lingue",
-      "items": ["Portoghese (Madrelingua)", "Inglese (Fluente)", "Italiano (Fluente)", "Spagnolo (Ottimo)", "Cinese Mandarino (Base)", "Francese (Base)"]
+      "items": [
+        "Portoghese (Madrelingua)",
+        "Inglese (Fluente)",
+        "Italiano (Fluente)",
+        "Spagnolo (Ottimo)",
+        "Cinese Mandarino (Base)",
+        "Francese (Base)"
+      ]
     },
     "digitalSkills": {
       "title": "Competenze Digitali",
-      "items": ["Microsoft Office", "Mac OS", "Toddle", "Slack", "Bulb", "Kinteract", "Piattaforme di documentazione educativa"]
+      "items": [
+        "Microsoft Office",
+        "Mac OS",
+        "Toddle",
+        "Slack",
+        "Bulb",
+        "Kinteract",
+        "Piattaforme di documentazione educativa"
+      ]
     }
   },
   "methodology": {
