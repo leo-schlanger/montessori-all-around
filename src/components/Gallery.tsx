@@ -22,6 +22,9 @@ const galleryImages = [
   { src: "/gallery/gallery-16.jpg", alt: "Featured in education magazine with pupils" },
   { src: "/gallery/gallery-17.jpg", alt: "Montessori teacher article feature" },
   { src: "/gallery/gallery-18.jpg", alt: "Parent workshop and community" },
+  { src: "/gallery/gallery-19.jpg", alt: "Montessori hands-on activity with educator and child" },
+  { src: "/gallery/gallery-20.jpg", alt: "Family puzzle activity with Montessori materials" },
+  { src: "/gallery/gallery-21.jpg", alt: "Child exploring Montessori tower and box materials" },
 ];
 
 function Lightbox({

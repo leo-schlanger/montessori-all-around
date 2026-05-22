@@ -1,9 +1,12 @@
-import { Award, Globe, GraduationCap, Heart, Languages, Sparkles } from "lucide-react";
+import { useState } from "react";
+import { Award, Download, Globe, GraduationCap, Heart, Languages, Sparkles } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
+import { generateCV } from "@/utils/generateCV";
 
 export function Educator() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const [downloading, setDownloading] = useState(false);
   const header = useScrollReveal();
   const photoSection = useScrollReveal({ threshold: 0.1 });
   const bioSection = useScrollReveal({ threshold: 0.1 });
@@ -193,6 +196,25 @@ export function Educator() {
           <p className="mt-4 font-inter text-cinza-texto/60 text-sm max-w-2xl mx-auto">
             {t("educator.international.description")}
           </p>
+          <button
+            onClick={async () => {
+              setDownloading(true);
+              try {
+                await generateCV(t, i18n.language);
+              } finally {
+                setDownloading(false);
+              }
+            }}
+            disabled={downloading}
+            className="mt-6 inline-flex items-center gap-2 bg-coral text-white font-inter text-sm font-medium px-6 py-3 rounded-full hover:bg-coral/90 transition-colors disabled:opacity-50"
+          >
+            {downloading ? (
+              <span className="animate-spin">⏳</span>
+            ) : (
+              <Download className="w-4 h-4" />
+            )}
+            {t("educator.downloadCV")}
+          </button>
         </div>
       </div>
     </section>

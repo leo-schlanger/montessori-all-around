@@ -31,8 +31,8 @@ export function Contact() {
     {
       icon: Phone,
       labelKey: "contact.info.phone",
-      value: "+351 912 591 952",
-      href: "tel:+351912591952",
+      value: "+351 928 379 802",
+      href: "tel:+351928379802",
     },
     {
       icon: MapPin,

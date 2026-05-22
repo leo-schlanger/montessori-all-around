@@ -131,7 +131,7 @@ function getPrivacyContent(lang: string) {
           title: "2. Responsável pelo Tratamento",
           content: [
             "O responsável pelo tratamento dos seus dados pessoais é:",
-            { type: "box", lines: ["Montessori All Around", "Lisboa, Portugal", "Email: carreira.roberta@yahoo.com", "Telefone: +351 912 345 678"] }
+            { type: "box", lines: ["Montessori All Around", "Lisboa, Portugal", "Email: carreira.roberta@yahoo.com", "Telefone: +351 928 379 802"] }
           ]
         },
         {
@@ -179,7 +179,7 @@ function getPrivacyContent(lang: string) {
           title: "2. Data Controller",
           content: [
             "The data controller for your personal data is:",
-            { type: "box", lines: ["Montessori All Around", "Lisbon, Portugal", "Email: carreira.roberta@yahoo.com", "Phone: +351 912 345 678"] }
+            { type: "box", lines: ["Montessori All Around", "Lisbon, Portugal", "Email: carreira.roberta@yahoo.com", "Phone: +351 928 379 802"] }
           ]
         },
         {
@@ -227,7 +227,7 @@ function getPrivacyContent(lang: string) {
           title: "2. Titolare del Trattamento",
           content: [
             "Il titolare del trattamento dei vostri dati personali è:",
-            { type: "box", lines: ["Montessori All Around", "Lisbona, Portogallo", "Email: carreira.roberta@yahoo.com", "Telefono: +351 912 345 678"] }
+            { type: "box", lines: ["Montessori All Around", "Lisbona, Portogallo", "Email: carreira.roberta@yahoo.com", "Telefono: +351 928 379 802"] }
           ]
         },
         {
@@ -275,7 +275,7 @@ function getPrivacyContent(lang: string) {
           title: "2. 数据控制者",
           content: [
             "您个人数据的数据控制者是：",
-            { type: "box", lines: ["Montessori All Around", "葡萄牙里斯本", "邮箱: carreira.roberta@yahoo.com", "电话: +351 912 345 678"] }
+            { type: "box", lines: ["Montessori All Around", "葡萄牙里斯本", "邮箱: carreira.roberta@yahoo.com", "电话: +351 928 379 802"] }
           ]
         },
         {
@@ -323,7 +323,7 @@ function getPrivacyContent(lang: string) {
           title: "2. Responsable del Tratamiento",
           content: [
             "El responsable del tratamiento de sus datos personales es:",
-            { type: "box", lines: ["Montessori All Around", "Lisboa, Portugal", "Email: carreira.roberta@yahoo.com", "Teléfono: +351 912 345 678"] }
+            { type: "box", lines: ["Montessori All Around", "Lisboa, Portugal", "Email: carreira.roberta@yahoo.com", "Teléfono: +351 928 379 802"] }
           ]
         },
         {
@@ -371,7 +371,7 @@ function getPrivacyContent(lang: string) {
           title: "2. Responsable du Traitement",
           content: [
             "Le responsable du traitement de vos données personnelles est :",
-            { type: "box", lines: ["Montessori All Around", "Lisbonne, Portugal", "Email : carreira.roberta@yahoo.com", "Téléphone : +351 912 345 678"] }
+            { type: "box", lines: ["Montessori All Around", "Lisbonne, Portugal", "Email : carreira.roberta@yahoo.com", "Téléphone : +351 928 379 802"] }
           ]
         },
         {
