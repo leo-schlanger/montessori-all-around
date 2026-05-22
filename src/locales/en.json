@@ -106,7 +106,18 @@
       ],
       "description": "Including leading schools such as Montessori School of Shanghai, The Little Oaks Montessori, Boundless Life and Nido Montessori Lisbon."
     },
-    "downloadCV": "Download CV"
+    "downloadCV": "Download CV",
+    "languages": {
+      "title": "Languages",
+      "items": [
+        "Portuguese (Native)",
+        "English (Fluent)",
+        "Italian (Fluent)",
+        "Spanish",
+        "French",
+        "Mandarin Chinese"
+      ]
+    }
   },
   "methodology": {
     "tag": "Our Approach",

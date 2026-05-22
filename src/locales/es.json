@@ -106,7 +106,18 @@
       ],
       "description": "Incluyendo escuelas de referencia como Montessori School of Shanghai, The Little Oaks Montessori, Boundless Life y Nido Montessori Lisboa."
     },
-    "downloadCV": "Descargar CV"
+    "downloadCV": "Descargar CV",
+    "languages": {
+      "title": "Idiomas",
+      "items": [
+        "Portugués (Nativo)",
+        "Inglés (Fluido)",
+        "Italiano (Fluido)",
+        "Español",
+        "Francés",
+        "Chino Mandarín"
+      ]
+    }
   },
   "methodology": {
     "tag": "Nuestro Enfoque",

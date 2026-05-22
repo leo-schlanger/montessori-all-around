@@ -15,15 +15,52 @@ function strip(html: string): string {
   return html.replace(/<[^>]*>/g, "");
 }
 
-async function loadImageAsBase64(url: string): Promise<string | null> {
+function formatDate(lang: string): string {
+  const now = new Date();
+  const localeMap: Record<string, string> = {
+    pt: "pt-PT",
+    en: "en-GB",
+    es: "es-ES",
+    fr: "fr-FR",
+    it: "it-IT",
+    zh: "en-GB",
+  };
+  return now.toLocaleDateString(localeMap[lang] || "pt-PT", {
+    month: "long",
+    year: "numeric",
+  });
+}
+
+/** Load image, crop to portrait (top-center) and return as JPEG base64 */
+async function loadCroppedPhoto(
+  url: string,
+  targetRatio = 4 / 5,
+): Promise<string | null> {
   try {
-    const res = await fetch(url);
-    const blob = await res.blob();
-    return new Promise((resolve) => {
-      const reader = new FileReader();
-      reader.onloadend = () => resolve(reader.result as string);
-      reader.readAsDataURL(blob);
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    await new Promise<void>((resolve, reject) => {
+      img.onload = () => resolve();
+      img.onerror = reject;
+      img.src = url;
     });
+
+    const { naturalWidth: sw, naturalHeight: sh } = img;
+    let cropW = sw;
+    let cropH = sw / targetRatio;
+    if (cropH > sh) {
+      cropH = sh;
+      cropW = sh * targetRatio;
+    }
+    const cropX = (sw - cropW) / 2;
+    const cropY = 0;
+
+    const canvas = document.createElement("canvas");
+    canvas.width = 400;
+    canvas.height = 500;
+    const ctx = canvas.getContext("2d")!;
+    ctx.drawImage(img, cropX, cropY, cropW, cropH, 0, 0, 400, 500);
+    return canvas.toDataURL("image/jpeg", 0.85);
   } catch {
     return null;
   }
@@ -79,15 +116,14 @@ export async function generateCV(t: TFunction, lang: string) {
     y += 7;
   };
 
-  // === PHOTO ===
-  const photo = await loadImageAsBase64("/roberta_carreira_perfil.jpg");
+  // === PHOTO (cropped to portrait) ===
+  const photo = await loadCroppedPhoto("/roberta_carreira_perfil.jpg");
   const photoW = 30;
-  const photoH = 38;
+  const photoH = 37.5;
   const textX = MARGIN + (photo ? photoW + 8 : 0);
   const textW = W - (photo ? photoW + 8 : 0);
 
   if (photo) {
-    // Rounded clip effect: draw photo with slight rounding
     doc.addImage(photo, "JPEG", MARGIN, y, photoW, photoH);
   }
 
@@ -101,18 +137,23 @@ export async function generateCV(t: TFunction, lang: string) {
   doc.setFont("helvetica", "normal");
   doc.setFontSize(10);
   doc.setTextColor(...CORAL);
-  const titleLines = doc.splitTextToSize(t("educator.title", o), textW) as string[];
+  const titleLines = doc.splitTextToSize(
+    t("educator.title", o),
+    textW,
+  ) as string[];
   doc.text(titleLines, textX, y + 16);
 
-  // === CONTACT ===
+  // === CONTACT INFO ===
   doc.setFontSize(8.5);
   doc.setTextColor(...GRAY);
   doc.text(
-    "carreira.roberta@yahoo.com  \u2022  +351 928 379 802",
+    "carreira.roberta@yahoo.com  |  +351 928 379 802",
     textX,
-    y + 24,
+    y + 23,
   );
-  doc.text(t("common.location", o), textX, y + 28.5);
+  doc.text(t("common.location", o), textX, y + 27);
+  doc.text("linkedin.com/in/robertacarreira", textX, y + 31);
+  doc.text("www.montessoriallaround.com", textX, y + 35);
 
   y += photoH + 6;
 
@@ -183,37 +224,57 @@ export async function generateCV(t: TFunction, lang: string) {
     ...o,
     returnObjects: true,
   }) as string[];
-  const colW = W / 2 - 4;
+  const colW = (W - 8) / 2;
   const half = Math.ceil(skills.length / 2);
-  const startY = y;
+
+  doc.setFont("helvetica", "normal");
+  doc.setFontSize(8.5);
+  doc.setTextColor(...DARK);
+
+  const leftItems = skills.slice(0, half);
+  const rightItems = skills.slice(half);
+
+  let leftY = y;
+  for (const skill of leftItems) {
+    doc.setFillColor(...CORAL);
+    doc.circle(MARGIN + 2, leftY - 1, 0.8, "F");
+    const lines = doc.splitTextToSize(skill, colW - 8) as string[];
+    doc.text(lines, MARGIN + 6, leftY);
+    leftY += lines.length * 3.6 + 2;
+  }
+
+  let rightY = y;
+  const rx = MARGIN + colW + 8;
+  for (const skill of rightItems) {
+    doc.setFillColor(...CORAL);
+    doc.circle(rx, rightY - 1, 0.8, "F");
+    const lines = doc.splitTextToSize(skill, colW - 8) as string[];
+    doc.text(lines, rx + 4, rightY);
+    rightY += lines.length * 3.6 + 2;
+  }
+
+  y = Math.max(leftY, rightY) + 2;
+
+  // === LANGUAGES ===
+  sectionTitle(t("educator.languages.title", o));
+  const languages = t("educator.languages.items", {
+    ...o,
+    returnObjects: true,
+  }) as string[];
 
   doc.setFont("helvetica", "normal");
   doc.setFontSize(9);
+  doc.setTextColor(...DARK);
 
-  for (let i = 0; i < half; i++) {
-    const rowY = startY + i * 5.5;
-    // Left column
-    doc.setFillColor(...CORAL);
-    doc.circle(MARGIN + 2, rowY - 1, 0.8, "F");
-    doc.setTextColor(...DARK);
-    doc.text(
-      (doc.splitTextToSize(skills[i], colW - 6) as string[]).join(" "),
-      MARGIN + 6,
-      rowY,
-    );
-    // Right column
-    if (i + half < skills.length) {
-      const rx = MARGIN + W / 2 + 2;
-      doc.setFillColor(...CORAL);
-      doc.circle(rx, rowY - 1, 0.8, "F");
-      doc.text(
-        (doc.splitTextToSize(skills[i + half], colW - 6) as string[]).join(" "),
-        rx + 4,
-        rowY,
-      );
-    }
+  // Display as inline tags
+  const langLine = languages.join("   |   ");
+  const langLines = doc.splitTextToSize(langLine, W) as string[];
+  checkPage(langLines.length * 4 + 2);
+  for (const line of langLines) {
+    doc.text(line, MARGIN, y);
+    y += 4.5;
   }
-  y = startY + half * 5.5 + 4;
+  y += 2;
 
   // === INTERNATIONAL EXPERIENCE ===
   sectionTitle(t("educator.international.title", o));
@@ -221,8 +282,13 @@ export async function generateCV(t: TFunction, lang: string) {
     ...o,
     returnObjects: true,
   }) as string[];
-  addWrapped(countries.join("  \u2022  "), MARGIN, W, 10, DARK, true, 4.5);
-  y += 1;
+
+  doc.setFont("helvetica", "bold");
+  doc.setFontSize(10);
+  doc.setTextColor(...DARK);
+  doc.text(countries.join("   |   "), MARGIN, y);
+  y += 5;
+
   addWrapped(t("educator.international.description", o), MARGIN, W, 9, GRAY);
 
   // === FOOTER ===
@@ -233,8 +299,10 @@ export async function generateCV(t: TFunction, lang: string) {
   doc.setFont("helvetica", "italic");
   doc.setFontSize(7);
   doc.setTextColor(...GRAY);
+
+  const date = formatDate(lang);
   doc.text(
-    "Montessori All Around  \u2022  projeto-montessori.vercel.app",
+    `${date}  |  Montessori All Around  |  www.montessoriallaround.com`,
     PW / 2,
     footerY,
     { align: "center" },
