@@ -25,6 +25,8 @@ const galleryImages = [
   { src: "/gallery/gallery-19.jpg", alt: "Montessori hands-on activity with educator and child" },
   { src: "/gallery/gallery-20.jpg", alt: "Family puzzle activity with Montessori materials" },
   { src: "/gallery/gallery-21.jpg", alt: "Child exploring Montessori tower and box materials" },
+  { src: "/testimonials/tomas-1.jpg", alt: "Former pupil Tomas as a young child in the Pink Class — practical life, sensorial and language activities" },
+  { src: "/testimonials/tomas-2.jpg", alt: "Teacher Roberta with her former pupil Tomas" },
 ];
 
 function Lightbox({

@@ -11,6 +11,7 @@ interface Testimonial {
   fullContent?: string;
   date?: string;
   verified?: boolean;
+  images?: string[];
 }
 
 function LetterModal({
@@ -74,6 +75,19 @@ function LetterModal({
               <p key={i}>{paragraph}</p>
             ))}
           </div>
+          {testimonial.images && testimonial.images.length > 0 && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mt-6">
+              {testimonial.images.map((image, i) => (
+                <img
+                  key={i}
+                  src={image}
+                  alt={`${testimonial.name} — ${i + 1}`}
+                  loading="lazy"
+                  className="w-full h-auto rounded-xl object-cover shadow-sm"
+                />
+              ))}
+            </div>
+          )}
           <div className="flex items-center gap-3 mt-8 pt-6 border-t border-bege-fundo">
             <div className="w-10 h-10 rounded-full bg-gradient-to-br from-azul-suave to-verde-pastel flex items-center justify-center flex-shrink-0">
               <span className="font-inter text-white text-sm font-medium">
@@ -177,6 +191,25 @@ export function Testimonials() {
                     <p className="font-inter text-cinza-texto/80 leading-relaxed mb-3 sm:mb-4 text-xs sm:text-sm">
                       "{testimonial.quote}"
                     </p>
+                    {testimonial.images && testimonial.images.length > 0 && (
+                      <div className="flex gap-2 mb-3 sm:mb-4">
+                        {testimonial.images.slice(0, 3).map((image, i) => (
+                          <button
+                            key={i}
+                            onClick={() => setOpenLetter(index)}
+                            className="w-14 h-14 sm:w-16 sm:h-16 rounded-lg overflow-hidden shadow-sm ring-1 ring-bege-fundo hover:ring-coral/40 transition-all"
+                            aria-label={t("testimonials.readMore")}
+                          >
+                            <img
+                              src={image}
+                              alt={`${testimonial.name} — ${i + 1}`}
+                              loading="lazy"
+                              className="w-full h-full object-cover"
+                            />
+                          </button>
+                        ))}
+                      </div>
+                    )}
                     {testimonial.fullContent && (
                       <button
                         onClick={() => setOpenLetter(index)}
